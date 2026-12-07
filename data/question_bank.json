@@ -1,0 +1,4862 @@
+[
+ {
+  "id": "SCH-R01",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "What comes next? 2, 5, 10, 17, 26, ___",
+  "difficulty": "Medium",
+  "options": {
+   "A": "38",
+   "B": "36",
+   "C": "35",
+   "D": "37"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "SCH-R02",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "What comes next? Z, X, U, Q, ___",
+  "difficulty": "Medium",
+  "options": {
+   "A": "M",
+   "B": "K",
+   "C": "N",
+   "D": "L"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "SCH-R03",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "What comes next? 1, 2, 6, 15, 31, ___",
+  "difficulty": "Medium",
+  "options": {
+   "A": "52",
+   "B": "46",
+   "C": "62",
+   "D": "56"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "SCH-R04",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "If 2 + 3 = 10 and 4 + 5 = 36, then 6 + 7 = ?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "72",
+   "B": "91",
+   "C": "78",
+   "D": "84"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "SCH-R05",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "In a class, Priya is 9th from the top and 16th from the bottom. How many students are in the class?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "25",
+   "B": "23",
+   "C": "24",
+   "D": "26"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "SCH-R06",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "Which number is the odd one out? 16, 25, 36, 48, 64",
+  "difficulty": "Medium",
+  "options": {
+   "A": "48",
+   "B": "64",
+   "C": "25",
+   "D": "36"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "SCH-R07",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "Pointing to a girl in a photo, Aman says, \"Her mother is the only daughter of my mother.\" How is the girl related to Aman?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Daughter",
+   "B": "Cousin",
+   "C": "Niece",
+   "D": "Sister"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "SCH-R08",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "If FRIEND is coded as HUMJTK, how is CANDLE coded?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "FDRIRL",
+   "B": "EDRIRL",
+   "C": "ECRIRL",
+   "D": "EDRIRK"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "SCH-R09",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "What is the angle between the hour and minute hands of a clock at 3:15?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "7.5°",
+   "B": "15°",
+   "C": "0°",
+   "D": "22.5°"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "SCH-R10",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "Sita walks 3 km north, then turns right and walks 4 km. How far is she from her starting point in a straight line?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "6 km",
+   "B": "1 km",
+   "C": "7 km",
+   "D": "5 km"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "SCH-R11",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "Statement: All roses are flowers. Some flowers fade quickly. Conclusion: Some roses fade quickly. Is the conclusion:",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Definitely true",
+   "B": "Definitely false",
+   "C": "Cannot be decided",
+   "D": "True only for red roses"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "SCH-R12",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "Today is Saturday. What day will it be 100 days from today?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Thursday",
+   "B": "Sunday",
+   "C": "Monday",
+   "D": "Tuesday"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "SCH-R13",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "5 pens and 3 pencils cost ₹56. One pen costs ₹10. What does one pencil cost?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "₹6",
+   "B": "₹3",
+   "C": "₹4",
+   "D": "₹2"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "SCH-R14",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "Two numbers are in the ratio 2:3 and add up to 45. What is the larger number?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "25",
+   "B": "30",
+   "C": "18",
+   "D": "27"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "SCH-R15",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "A tank that is 3/4 full holds 60 litres. What is its full capacity?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "80 L",
+   "B": "100 L",
+   "C": "75 L",
+   "D": "90 L"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "SCH-R16",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "The average of 5 numbers is 12. If the number 20 is removed, what is the average of the rest?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "10",
+   "B": "12",
+   "C": "11",
+   "D": "8"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "SCH-R17",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "A toy bought for ₹400 is sold at a 15% profit. What is the selling price?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "₹415",
+   "B": "₹440",
+   "C": "₹460",
+   "D": "₹475"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "SCH-R18",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "A square has an area of 81 cm². What is its perimeter?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "32 cm",
+   "B": "81 cm",
+   "C": "36 cm",
+   "D": "40 cm"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "SCH-R19",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "A car travels at 72 km/h. What is its speed in metres per second?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "26 m/s",
+   "B": "18 m/s",
+   "C": "20 m/s",
+   "D": "24 m/s"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "SCH-R20",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "3/5 of a number is 45. What is 2/3 of the same number?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "60",
+   "B": "30",
+   "C": "50",
+   "D": "45"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "SCH-R21",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "A father is 4 times as old as his son. In 5 years he will be 3 times as old. How old is the son now?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "15",
+   "B": "10",
+   "C": "12",
+   "D": "8"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "SCH-R22",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "What is the LCM of 12 and 18?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "6",
+   "B": "72",
+   "C": "36",
+   "D": "216"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "SCH-R23",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "Rohan cycles 12 km at 8 km/h. How long does he take?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "1 h 30 min",
+   "B": "1 h 20 min",
+   "C": "2 h",
+   "D": "1 h 45 min"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "SCH-R24",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "Solve: 0.25 × 48 + 3² − 15 ÷ 3",
+  "difficulty": "Hard",
+  "options": {
+   "A": "4",
+   "B": "14",
+   "C": "18",
+   "D": "16"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "SCH-R25",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Which word means the same as \"reluctant\"?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Happy",
+   "B": "Eager",
+   "C": "Ready",
+   "D": "Unwilling"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "SCH-R26",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "What is the opposite of \"humble\"?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Polite",
+   "B": "Proud",
+   "C": "Kind",
+   "D": "Simple"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "SCH-R27",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Author is to Book as Composer is to ___",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Concert",
+   "B": "Piano",
+   "C": "Singer",
+   "D": "Symphony"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "SCH-R28",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Which is the odd one out?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Mercury",
+   "B": "Venus",
+   "C": "Mars",
+   "D": "Moon"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "SCH-R29",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Which spelling is correct?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Recieve",
+   "B": "Receive",
+   "C": "Receeve",
+   "D": "Riceive"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "SCH-R30",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "What is the opposite of \"scarce\"?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Small",
+   "B": "Plentiful",
+   "C": "Few",
+   "D": "Rare"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "SCH-R31",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Which sentence is correct?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Neither Riya nor her friends were ready.",
+   "B": "Neither Riya nor her friends was ready.",
+   "C": "Neither Riya or her friends were ready.",
+   "D": "Neither Riya nor her friends is ready."
+  },
+  "answer": "A"
+ },
+ {
+  "id": "SCH-R32",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Fill in the blank: If I ___ a bird, I would fly over the mountains.",
+  "difficulty": "Hard",
+  "options": {
+   "A": "be",
+   "B": "was",
+   "C": "were",
+   "D": "am"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "SCH-R33",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "What is a place where birds are kept called?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Aquarium",
+   "B": "Apiary",
+   "C": "Aviary",
+   "D": "Zoo"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "SCH-R34",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "What does the idiom \"a piece of cake\" mean?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "A difficult task",
+   "B": "A sweet treat",
+   "C": "Something very easy",
+   "D": "A small part"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "SCH-R35",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "What is the opposite of \"expand\"?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Extend",
+   "B": "Spread",
+   "C": "Contract",
+   "D": "Grow"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "SCH-R36",
+  "group": "school",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "What is the passive voice of \"The cat chased the mouse\"?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "The mouse was chased by the cat.",
+   "B": "The mouse has been chased by the cat.",
+   "C": "The mouse is chased by the cat.",
+   "D": "The mouse chased the cat."
+  },
+  "answer": "A"
+ },
+ {
+  "id": "SCH-S01",
+  "group": "school",
+  "type": "situation",
+  "category": "Empathy",
+  "question": "A classmate is sitting alone at lunch and looks sad. What do you do?",
+  "options": {
+   "A": "Ignore them",
+   "B": "Ask if they want to sit with you",
+   "C": "Laugh about it with your friends",
+   "D": "Tell the teacher later"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-S02",
+  "group": "school",
+  "type": "situation",
+  "category": "Sportsmanship",
+  "question": "You lose a game you really wanted to win. What do you do?",
+  "options": {
+   "A": "Shout and throw things",
+   "B": "Say the other team cheated",
+   "C": "Feel upset but congratulate the winner",
+   "D": "Walk away and refuse to play again"
+  },
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 3,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-S03",
+  "group": "school",
+  "type": "situation",
+  "category": "Trust",
+  "question": "Your friend tells you a secret that isn't dangerous. What do you do?",
+  "options": {
+   "A": "Tell everyone",
+   "B": "Keep it to yourself",
+   "C": "Post it online",
+   "D": "Tell only one other friend"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-S04",
+  "group": "school",
+  "type": "situation",
+  "category": "Growth mindset",
+  "question": "You get a low mark on a test. What do you do?",
+  "options": {
+   "A": "Hide the paper",
+   "B": "Decide you are bad at the subject",
+   "C": "Look at what went wrong and ask for help",
+   "D": "Blame the teacher"
+  },
+  "scores": {
+   "A": 0,
+   "B": 1,
+   "C": 3,
+   "D": 0
+  }
+ },
+ {
+  "id": "SCH-S05",
+  "group": "school",
+  "type": "situation",
+  "category": "Courage",
+  "question": "Someone in your class is being teased again and again. What do you do?",
+  "options": {
+   "A": "Join in",
+   "B": "Walk away and say nothing",
+   "C": "Stand up for them or tell a trusted adult",
+   "D": "Laugh quietly"
+  },
+  "scores": {
+   "A": 0,
+   "B": 1,
+   "C": 3,
+   "D": 0
+  }
+ },
+ {
+  "id": "SCH-S06",
+  "group": "school",
+  "type": "situation",
+  "category": "Honesty",
+  "question": "You find a wallet in the playground. What do you do?",
+  "options": {
+   "A": "Keep it",
+   "B": "Give it to a teacher",
+   "C": "Leave it where it is",
+   "D": "Take the money and return the wallet"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "SCH-S07",
+  "group": "school",
+  "type": "situation",
+  "category": "Teamwork",
+  "question": "In a group project, one member is not doing any work. What do you do?",
+  "options": {
+   "A": "Do all their work yourself",
+   "B": "Complain loudly about them",
+   "C": "Talk to them and share the tasks fairly",
+   "D": "Tell the teacher straight away"
+  },
+  "scores": {
+   "A": 1,
+   "B": 0,
+   "C": 3,
+   "D": 2
+  }
+ },
+ {
+  "id": "SCH-S08",
+  "group": "school",
+  "type": "situation",
+  "category": "Honesty",
+  "question": "You break a neighbour's window while playing cricket. What do you do?",
+  "options": {
+   "A": "Run away",
+   "B": "Blame a friend",
+   "C": "Tell the owner and say sorry",
+   "D": "Wait to see if anyone noticed"
+  },
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 3,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-S09",
+  "group": "school",
+  "type": "situation",
+  "category": "Responsibility",
+  "question": "You have an exam tomorrow and friends invite you to a party tonight. What do you do?",
+  "options": {
+   "A": "Go and stay out late",
+   "B": "Study first and join briefly only if you are ready",
+   "C": "Stop replying to your friends",
+   "D": "Go and plan to copy in the exam"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "SCH-S10",
+  "group": "school",
+  "type": "situation",
+  "category": "Inclusion",
+  "question": "A new student doesn't speak your language well. What do you do?",
+  "options": {
+   "A": "Make fun of them",
+   "B": "Ignore them",
+   "C": "Help them and include them in activities",
+   "D": "Tell them to learn the language first"
+  },
+  "scores": {
+   "A": 0,
+   "B": 1,
+   "C": 3,
+   "D": 0
+  }
+ },
+ {
+  "id": "SCH-S11",
+  "group": "school",
+  "type": "situation",
+  "category": "Integrity",
+  "question": "A friend asks to copy your homework. What do you do?",
+  "options": {
+   "A": "Let them copy it",
+   "B": "Say no, but offer to help them understand it",
+   "C": "Tell the teacher immediately",
+   "D": "Give them wrong answers on purpose"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "SCH-S12",
+  "group": "school",
+  "type": "situation",
+  "category": "Managing stress",
+  "question": "You feel very nervous before going on stage. What do you do?",
+  "options": {
+   "A": "Refuse to go on",
+   "B": "Take deep breaths and remember your practice",
+   "C": "Pretend to be sick",
+   "D": "Tell your teacher you are nervous and ask for tips"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 2
+  }
+ },
+ {
+  "id": "SCH-S13",
+  "group": "school",
+  "type": "situation",
+  "category": "Conflict",
+  "question": "Two friends have a fight and both want you on their side. What do you do?",
+  "options": {
+   "A": "Pick one side",
+   "B": "Help them talk it out",
+   "C": "Stay away from both",
+   "D": "Spread what each one said"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "SCH-S14",
+  "group": "school",
+  "type": "situation",
+  "category": "Communication",
+  "question": "Your teacher makes a mistake on the board. What do you do?",
+  "options": {
+   "A": "Shout it out and laugh",
+   "B": "Raise your hand and politely point it out",
+   "C": "Say nothing",
+   "D": "Tell classmates later that the teacher was wrong"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "SCH-S15",
+  "group": "school",
+  "type": "situation",
+  "category": "Honesty",
+  "question": "You forgot to do your homework. What do you do?",
+  "options": {
+   "A": "Make up an excuse",
+   "B": "Tell the truth and offer to submit it the next day",
+   "C": "Quickly copy from a friend",
+   "D": "Say nothing and hope the teacher doesn't check"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-S16",
+  "group": "school",
+  "type": "situation",
+  "category": "Empathy",
+  "question": "A younger child falls and gets hurt in the park. What do you do?",
+  "options": {
+   "A": "Laugh",
+   "B": "Help them up and call an adult",
+   "C": "Walk away",
+   "D": "Watch while others help"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-S17",
+  "group": "school",
+  "type": "situation",
+  "category": "Teamwork",
+  "question": "Your team captain gives you a position you don't like. What do you do?",
+  "options": {
+   "A": "Quit the team",
+   "B": "Sulk during the game",
+   "C": "Play your best and talk to the captain later",
+   "D": "Argue in front of the team"
+  },
+  "scores": {
+   "A": 0,
+   "B": 1,
+   "C": 3,
+   "D": 0
+  }
+ },
+ {
+  "id": "SCH-S18",
+  "group": "school",
+  "type": "situation",
+  "category": "Responsibility",
+  "question": "You have free time at home and your parents are busy. What do you do?",
+  "options": {
+   "A": "Play video games all day",
+   "B": "Help with some chores, then relax",
+   "C": "Complain that you are bored",
+   "D": "Read or learn something new"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 2
+  }
+ },
+ {
+  "id": "SCH-S19",
+  "group": "school",
+  "type": "situation",
+  "category": "Digital citizenship",
+  "question": "Someone shares an embarrassing photo of a classmate in a group chat. What do you do?",
+  "options": {
+   "A": "Forward it",
+   "B": "Reply with a laughing emoji",
+   "C": "Ask them to delete it and tell a trusted adult",
+   "D": "Ignore it"
+  },
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 3,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-S20",
+  "group": "school",
+  "type": "situation",
+  "category": "Learning",
+  "question": "You don't understand today's lesson. What do you do?",
+  "options": {
+   "A": "Pretend you understood",
+   "B": "Ask the teacher after class",
+   "C": "Give up on the topic",
+   "D": "Ask a friend to explain later"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 2
+  }
+ },
+ {
+  "id": "SCH-S21",
+  "group": "school",
+  "type": "situation",
+  "category": "Humility",
+  "question": "You win a prize, but your best friend didn't. What do you do?",
+  "options": {
+   "A": "Show off about it",
+   "B": "Thank everyone and encourage your friend",
+   "C": "Hide that you won",
+   "D": "Say your friend should have tried harder"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "SCH-S22",
+  "group": "school",
+  "type": "situation",
+  "category": "Honesty",
+  "question": "A shopkeeper gives you too much change by mistake. What do you do?",
+  "options": {
+   "A": "Keep it",
+   "B": "Return the extra money",
+   "C": "Tell your parents later",
+   "D": "Buy sweets with it"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "SCH-P01",
+  "group": "school",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I like trying new things, like new foods or games.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P02",
+  "group": "school",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I enjoy imagining stories, inventions or faraway places.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P03",
+  "group": "school",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I like finding out how things work.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P04",
+  "group": "school",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I prefer doing things the same way every time.",
+  "reverse": true
+ },
+ {
+  "id": "SCH-P05",
+  "group": "school",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I keep my school bag and desk tidy.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P06",
+  "group": "school",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I finish my homework before I play.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P07",
+  "group": "school",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I often forget things I need for school.",
+  "reverse": true
+ },
+ {
+  "id": "SCH-P08",
+  "group": "school",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "When I start something, I finish it.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P09",
+  "group": "school",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I enjoy being with a big group of friends.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P10",
+  "group": "school",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I find it easy to talk to children I don't know.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P11",
+  "group": "school",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I like speaking in front of the class.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P12",
+  "group": "school",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I prefer to play alone.",
+  "reverse": true
+ },
+ {
+  "id": "SCH-P13",
+  "group": "school",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I like helping others, even when nobody asks me to.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P14",
+  "group": "school",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I share my things easily.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P15",
+  "group": "school",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I forgive my friends quickly.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P16",
+  "group": "school",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I sometimes argue just to win.",
+  "reverse": true
+ },
+ {
+  "id": "SCH-P17",
+  "group": "school",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I stay calm when something goes wrong.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P18",
+  "group": "school",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I don't worry much about tests.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P19",
+  "group": "school",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I get upset easily over small things.",
+  "reverse": true
+ },
+ {
+  "id": "SCH-P20",
+  "group": "school",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I can calm myself down when I am angry.",
+  "reverse": false
+ },
+ {
+  "id": "COL-R01",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "What comes next? 2, 3, 10, 15, 26, 35, ___",
+  "difficulty": "Medium",
+  "options": {
+   "A": "49",
+   "B": "51",
+   "C": "48",
+   "D": "50"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "COL-R02",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "What comes next? 4, 6, 12, 30, 90, ___",
+  "difficulty": "Medium",
+  "options": {
+   "A": "270",
+   "B": "360",
+   "C": "315",
+   "D": "300"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "COL-R03",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "Statements: Some pens are books. No book is a bag. Conclusions: I. Some pens are not bags. II. Some bags are pens.",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Only I follows",
+   "B": "Only II follows",
+   "C": "Both follow",
+   "D": "Neither follows"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "COL-R04",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "In a code, \"sky is blue\" = \"ta na pa\", \"blue and red\" = \"na ka ja\" and \"red is good\" = \"ja pa ra\". What is the code for \"blue\"?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "pa",
+   "B": "na",
+   "C": "ja",
+   "D": "ta"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "COL-R05",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "A + B means A is the mother of B; A × B means A is the brother of B; A − B means A is the sister of B. If P + Q × R − S, how is P related to S?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Mother",
+   "B": "Aunt",
+   "C": "Sister",
+   "D": "Grandmother"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "COL-R06",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "A cube painted on all faces is cut into 27 equal small cubes. How many small cubes have exactly two faces painted?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "8",
+   "B": "6",
+   "C": "1",
+   "D": "12"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "COL-R07",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "Six people sit in a row facing north. B is third from the left. D is immediately right of B. F is at one end. A sits between F and B. C is not next to D. Who is second from the right?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "C",
+   "B": "E",
+   "C": "D",
+   "D": "A"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "COL-R08",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "15 August 1947 was a Friday. What day was 15 August 1950?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Thursday",
+   "B": "Wednesday",
+   "C": "Monday",
+   "D": "Tuesday"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "COL-R09",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "How many times do the hour and minute hands of a clock coincide in 24 hours?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "48",
+   "B": "44",
+   "C": "22",
+   "D": "24"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "COL-R10",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "What is Ravi's rank from the top in a class of 40? Statement I: His rank from the bottom is 15. Statement II: Sita is 10 ranks above Ravi.",
+  "difficulty": "Hard",
+  "options": {
+   "A": "I alone is enough",
+   "B": "II alone is enough",
+   "C": "I and II together are needed",
+   "D": "Neither is enough"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "COL-R11",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "A man faces north, turns 135° clockwise, then turns 180° anticlockwise. Which way is he facing now?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "North-east",
+   "B": "South-east",
+   "C": "North-west",
+   "D": "South-west"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "COL-R12",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "After a new gym opened, the town's average weight fell. A reporter concludes the gym caused it. Which fact most weakens this conclusion?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "The gym has 500 members",
+   "B": "The gym's fees are low",
+   "C": "Most members visit weekly",
+   "D": "A city-wide diet campaign started the same month"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "COL-R13",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "40 litres of a milk–water mixture is in the ratio 3:1. How much water must be added to make the ratio 1:1?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "20 L",
+   "B": "15 L",
+   "C": "30 L",
+   "D": "10 L"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "COL-R14",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "A boat's speed in still water is 15 km/h and the stream flows at 3 km/h. How long does a 36 km trip downstream and back take?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "4 h",
+   "B": "4.5 h",
+   "C": "6 h",
+   "D": "5 h"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "COL-R15",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "Two items are each sold for ₹990, one at a 10% profit and the other at a 10% loss. What is the overall result?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "2% loss",
+   "B": "No profit, no loss",
+   "C": "1% profit",
+   "D": "1% loss"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "COL-R16",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "A and B together finish a job in 12 days. B alone takes 30 days. How long does A alone take?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "18 days",
+   "B": "20 days",
+   "C": "24 days",
+   "D": "15 days"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "COL-R17",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "What is the difference between compound and simple interest on ₹5,000 at 10% a year for 2 years?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "₹25",
+   "B": "₹100",
+   "C": "₹50",
+   "D": "₹500"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "COL-R18",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "A 200 m train running at 72 km/h crosses a 300 m platform. How long does it take?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "15 s",
+   "B": "30 s",
+   "C": "25 s",
+   "D": "20 s"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "COL-R19",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "The average age of 10 students is 15. When the teacher's age is included, the average becomes 16. How old is the teacher?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "26",
+   "B": "27",
+   "C": "31",
+   "D": "25"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "COL-R20",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "Two cards are drawn from a pack of 52 without replacement. What is the probability that both are aces?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "1/13",
+   "B": "1/221",
+   "C": "2/221",
+   "D": "1/169"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "COL-R21",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "In how many ways can the letters of LEVEL be arranged?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "120",
+   "B": "20",
+   "C": "60",
+   "D": "30"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "COL-R22",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "A's salary is 25% more than B's. By what percentage is B's salary less than A's?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "25%",
+   "B": "15%",
+   "C": "30%",
+   "D": "20%"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "COL-R23",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "Pipe A fills a tank in 10 h, pipe B in 15 h and pipe C empties it in 30 h. With all three open, how long does the tank take to fill?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "8 h",
+   "B": "9 h",
+   "C": "7.5 h",
+   "D": "6 h"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "COL-R24",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "What is the remainder when 2^31 is divided by 5?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "3",
+   "B": "2",
+   "C": "4",
+   "D": "1"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "COL-R25",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Choose the word closest in meaning to \"obfuscate\".",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Clarify",
+   "B": "Reveal",
+   "C": "Celebrate",
+   "D": "Make unclear"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "COL-R26",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Choose the opposite of \"laconic\".",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Brief",
+   "B": "Verbose",
+   "C": "Rude",
+   "D": "Silent"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "COL-R27",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Cacophony is to Sound as Stench is to ___",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Taste",
+   "B": "Noise",
+   "C": "Smell",
+   "D": "Sight"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "COL-R28",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Which word means \"government by the wealthy\"?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Aristocracy",
+   "B": "Oligarchy",
+   "C": "Plutocracy",
+   "D": "Autocracy"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "COL-R29",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Choose the word closest in meaning to \"sanguine\".",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Gloomy",
+   "B": "Optimistic",
+   "C": "Bloody",
+   "D": "Angry"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "COL-R30",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "What does \"burn the midnight oil\" mean?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Cause a fire",
+   "B": "Wake up early",
+   "C": "Waste resources",
+   "D": "Work late into the night"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "COL-R31",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Find the part with the error: \"Hardly had he reached the station / when the train / had left / the platform.\"",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Hardly had he reached the station",
+   "B": "when the train",
+   "C": "had left",
+   "D": "the platform"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "COL-R32",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Fill in the blank: The professor's ___ remarks offended nobody, yet made his displeasure clear.",
+  "difficulty": "Hard",
+  "options": {
+   "A": "vitriolic",
+   "B": "caustic",
+   "C": "tactful",
+   "D": "blunt"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "COL-R33",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Which sentence is correct?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "One of my friend who lives in Delhi is a doctor.",
+   "B": "One of my friends who lives in Delhi is a doctor.",
+   "C": "One of my friends who lives in Delhi are a doctor.",
+   "D": "One of my friends who live in Delhi are a doctor."
+  },
+  "answer": "B"
+ },
+ {
+  "id": "COL-R34",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Choose the opposite of \"ephemeral\".",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Fleeting",
+   "B": "Eternal",
+   "C": "Fragile",
+   "D": "Brief"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "COL-R35",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "\"Every candidate who cleared the written test was interviewed. Meera was not interviewed.\" What follows?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Meera cleared the written test",
+   "B": "Meera did not clear the written test",
+   "C": "Cannot be determined",
+   "D": "Meera did not apply"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "COL-R36",
+  "group": "college",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Fill in the blank: His argument was so ___ that even his critics agreed with it.",
+  "difficulty": "Hard",
+  "options": {
+   "A": "cogent",
+   "B": "tenuous",
+   "C": "fallacious",
+   "D": "spurious"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "COL-S01",
+  "group": "college",
+  "type": "situation",
+  "category": "Teamwork",
+  "question": "The group project is due tomorrow and a teammate hasn't done their part. What do you do?",
+  "options": {
+   "A": "Do it yourself without telling anyone",
+   "B": "Report them to the professor straight away",
+   "C": "Contact them, find out what happened and share out the remaining work",
+   "D": "Submit it incomplete and blame them"
+  },
+  "scores": {
+   "A": 1,
+   "B": 1,
+   "C": 3,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-S02",
+  "group": "college",
+  "type": "situation",
+  "category": "Integrity",
+  "question": "You notice a friend copying an assignment from the internet. What do you do?",
+  "options": {
+   "A": "Ignore it",
+   "B": "Talk to them privately about the risks",
+   "C": "Copy as well",
+   "D": "Post about it on social media"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-S03",
+  "group": "college",
+  "type": "situation",
+  "category": "Commitment",
+  "question": "You've accepted an internship, and then a better offer arrives. What do you do?",
+  "options": {
+   "A": "Drop the first one without telling them",
+   "B": "Be honest with both companies and decide responsibly",
+   "C": "Accept both and decide later",
+   "D": "Turn down the new offer without considering it"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 2
+  }
+ },
+ {
+  "id": "COL-S04",
+  "group": "college",
+  "type": "situation",
+  "category": "Handling feedback",
+  "question": "A professor criticises your presentation harshly in class. What do you do?",
+  "options": {
+   "A": "Argue in class",
+   "B": "Note the points and ask how to improve",
+   "C": "Stop attending the class",
+   "D": "Complain to friends"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S05",
+  "group": "college",
+  "type": "situation",
+  "category": "Managing stress",
+  "question": "You have three exams in two days. What do you do?",
+  "options": {
+   "A": "Pull all-nighters",
+   "B": "Make a schedule and prioritise",
+   "C": "Skip one exam",
+   "D": "Panic and do nothing"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-S06",
+  "group": "college",
+  "type": "situation",
+  "category": "Problem solving",
+  "question": "You are coordinating a club event and the sponsor pulls out at the last minute. What do you do?",
+  "options": {
+   "A": "Cancel the event",
+   "B": "Blame the team",
+   "C": "Look for alternatives fast and scale the event down",
+   "D": "Hide the problem"
+  },
+  "scores": {
+   "A": 1,
+   "B": 0,
+   "C": 3,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-S07",
+  "group": "college",
+  "type": "situation",
+  "category": "Conflict",
+  "question": "Your roommate plays loud music late at night. What do you do?",
+  "options": {
+   "A": "Complain to the warden first",
+   "B": "Have a calm talk and agree on house rules",
+   "C": "Play your music even louder",
+   "D": "Put up with it silently"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S08",
+  "group": "college",
+  "type": "situation",
+  "category": "Accountability",
+  "question": "You made an error in a shared spreadsheet that changed the team's results. What do you do?",
+  "options": {
+   "A": "Hide it",
+   "B": "Tell the team and fix it",
+   "C": "Blame the software",
+   "D": "Fix it quietly"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S09",
+  "group": "college",
+  "type": "situation",
+  "category": "Inclusion",
+  "question": "A classmate from a different background is being left out of groups. What do you do?",
+  "options": {
+   "A": "Join in leaving them out",
+   "B": "Invite them to your group",
+   "C": "Ignore it",
+   "D": "Tell them to adjust"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-S10",
+  "group": "college",
+  "type": "situation",
+  "category": "Integrity",
+  "question": "Someone offers you a leaked exam paper. What do you do?",
+  "options": {
+   "A": "Take it",
+   "B": "Refuse and inform the authorities",
+   "C": "Refuse quietly",
+   "D": "Share it with friends"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 2,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-S11",
+  "group": "college",
+  "type": "situation",
+  "category": "Leadership",
+  "question": "One team member dominates every discussion. What do you do?",
+  "options": {
+   "A": "Let it continue",
+   "B": "Interrupt them rudely",
+   "C": "Suggest a format where everyone gets a turn",
+   "D": "Leave the team"
+  },
+  "scores": {
+   "A": 1,
+   "B": 0,
+   "C": 3,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-S12",
+  "group": "college",
+  "type": "situation",
+  "category": "Resilience",
+  "question": "You fail a course you expected to pass. What do you do?",
+  "options": {
+   "A": "Drop out",
+   "B": "Look at your mistakes, meet the professor and make a plan",
+   "C": "Blame the professor",
+   "D": "Ignore it and move on"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S13",
+  "group": "college",
+  "type": "situation",
+  "category": "Empathy",
+  "question": "A friend seems very stressed and withdrawn. What do you do?",
+  "options": {
+   "A": "Ignore it",
+   "B": "Check in privately and suggest counselling support",
+   "C": "Joke about it",
+   "D": "Give them space and wait"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S14",
+  "group": "college",
+  "type": "situation",
+  "category": "Digital responsibility",
+  "question": "A post criticising your college goes viral and friends ask you to react. What do you do?",
+  "options": {
+   "A": "Post an angry reply",
+   "B": "Check the facts before responding responsibly",
+   "C": "Share it without reading it",
+   "D": "Ignore it completely"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S15",
+  "group": "college",
+  "type": "situation",
+  "category": "Time management",
+  "question": "Your part-time job clashes with your classes. What do you do?",
+  "options": {
+   "A": "Quit your studies",
+   "B": "Ask your manager to adjust your schedule",
+   "C": "Skip classes secretly",
+   "D": "Keep doing both until you burn out"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S16",
+  "group": "college",
+  "type": "situation",
+  "category": "Integrity",
+  "question": "Your lab results don't match what you expected. What do you do?",
+  "options": {
+   "A": "Change the data",
+   "B": "Report the real results and investigate",
+   "C": "Repeat once, then fake it",
+   "D": "Ignore the difference"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S17",
+  "group": "college",
+  "type": "situation",
+  "category": "Conflict resolution",
+  "question": "As fest leader, two volunteers start arguing. What do you do?",
+  "options": {
+   "A": "Take one side",
+   "B": "Listen to both and find a solution",
+   "C": "Remove both from the team",
+   "D": "Ignore it"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-S18",
+  "group": "college",
+  "type": "situation",
+  "category": "Communication",
+  "question": "You missed a deadline because you were ill. What do you do?",
+  "options": {
+   "A": "Say nothing",
+   "B": "Tell the professor, show proof and ask for an extension",
+   "C": "Make up a different excuse",
+   "D": "Rush in poor-quality work"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S19",
+  "group": "college",
+  "type": "situation",
+  "category": "Adaptability",
+  "question": "You are asked to present at short notice. What do you do?",
+  "options": {
+   "A": "Refuse",
+   "B": "Accept and quickly prepare the key points",
+   "C": "Accept and go in unprepared",
+   "D": "Secretly ask someone else to do it"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-S20",
+  "group": "college",
+  "type": "situation",
+  "category": "Self-awareness",
+  "question": "A campus recruiter asks about your weaknesses. What do you do?",
+  "options": {
+   "A": "Say you have none",
+   "B": "Share a real one and how you are working on it",
+   "C": "Give a disguised strength like \"perfectionist\"",
+   "D": "Change the topic"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-S21",
+  "group": "college",
+  "type": "situation",
+  "category": "Integrity",
+  "question": "A friend asks you to mark their attendance when they are absent. What do you do?",
+  "options": {
+   "A": "Do it",
+   "B": "Politely say no",
+   "C": "Agree but feel bad",
+   "D": "Report the friend"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S22",
+  "group": "college",
+  "type": "situation",
+  "category": "Integrity",
+  "question": "A senior will share notes only if you do their assignment. What do you do?",
+  "options": {
+   "A": "Agree",
+   "B": "Say no and form a study group instead",
+   "C": "Report them to the faculty",
+   "D": "Pay them for the notes"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-P01",
+  "group": "college",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I enjoy exploring ideas beyond my syllabus.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P02",
+  "group": "college",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I like hearing points of view different from mine.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P03",
+  "group": "college",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I am curious about other cultures.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P04",
+  "group": "college",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I prefer sticking to familiar routines.",
+  "reverse": true
+ },
+ {
+  "id": "COL-P05",
+  "group": "college",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I plan my study schedule in advance.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P06",
+  "group": "college",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I submit assignments on time.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P07",
+  "group": "college",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I often leave things until the last minute.",
+  "reverse": true
+ },
+ {
+  "id": "COL-P08",
+  "group": "college",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I pay close attention to details.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P09",
+  "group": "college",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I enjoy meeting new people at events.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P10",
+  "group": "college",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "Working in groups gives me energy.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P11",
+  "group": "college",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I am comfortable taking the lead in discussions.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P12",
+  "group": "college",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I prefer to stay in the background.",
+  "reverse": true
+ },
+ {
+  "id": "COL-P13",
+  "group": "college",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I think about others' feelings before I decide.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P14",
+  "group": "college",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I am willing to compromise in a disagreement.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P15",
+  "group": "college",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I find it hard to trust people.",
+  "reverse": true
+ },
+ {
+  "id": "COL-P16",
+  "group": "college",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I enjoy volunteering to help others.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P17",
+  "group": "college",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I handle pressure well during exams.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P18",
+  "group": "college",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I bounce back quickly from setbacks.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P19",
+  "group": "college",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I often feel anxious about the future.",
+  "reverse": true
+ },
+ {
+  "id": "COL-P20",
+  "group": "college",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I stay calm in arguments.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-R01",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "What comes next? 3, 5, 9, 17, 33, ___",
+  "difficulty": "Medium",
+  "options": {
+   "A": "65",
+   "B": "63",
+   "C": "66",
+   "D": "64"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "HIR-R02",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "What comes next? 7, 26, 63, 124, ___",
+  "difficulty": "Medium",
+  "options": {
+   "A": "216",
+   "B": "215",
+   "C": "225",
+   "D": "217"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "HIR-R03",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "Statements: All analysts are graduates. No graduate is a fresher. Some freshers are interns. Conclusions: I. No analyst is a fresher. II. Some interns are not graduates.",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Only I follows",
+   "B": "Only II follows",
+   "C": "Both follow",
+   "D": "Neither follows"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "HIR-R04",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "In a code, each letter is replaced by the letter two places after it, and the word is then reversed. How is PLAN written?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "PCMR",
+   "B": "QCNR",
+   "C": "PCNR",
+   "D": "RNCP"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "HIR-R05",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "A 4 × 4 × 4 cube is painted on all faces and cut into 64 small cubes. How many small cubes have no painted face?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "24",
+   "B": "27",
+   "C": "8",
+   "D": "16"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "HIR-R06",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "If 1 March of a non-leap year is a Monday, what day is 1 May?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Saturday",
+   "B": "Friday",
+   "C": "Thursday",
+   "D": "Sunday"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "HIR-R07",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "Seven employees sit in a row facing north. R is 4th from the left. T is second to the right of R. Q is immediately left of R. V is at the right end and P at the left end. U is not next to T. Who sits immediately left of T?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "V",
+   "B": "R",
+   "C": "U",
+   "D": "S"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "HIR-R08",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "What is the team's total monthly salary bill? Statement I: The team has 8 members. Statement II: The average salary is ₹60,000.",
+  "difficulty": "Hard",
+  "options": {
+   "A": "I alone is enough",
+   "B": "II alone is enough",
+   "C": "I and II together are needed",
+   "D": "Neither is enough"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "HIR-R09",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "A is the father of B. B is the sister of C. D is the wife of A. E is the son of C. How is D related to E?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Sister",
+   "B": "Aunt",
+   "C": "Mother",
+   "D": "Grandmother"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "HIR-R10",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "Company X's sales rose 20% after a new ad campaign, and the CEO credits the campaign. Which fact most weakens this claim?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "The campaign ran on TV and online",
+   "B": "The main competitor's product was recalled that quarter",
+   "C": "Sales staff got new training a year ago",
+   "D": "The campaign cost ₹50 lakh"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "HIR-R11",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "What is the angle between the hour and minute hands at 7:20?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "100°",
+   "B": "120°",
+   "C": "90°",
+   "D": "110°"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "HIR-R12",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Logical",
+  "question": "If the server is down, the website shows an error. The website is not showing an error. What follows?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Cannot be determined",
+   "B": "The server is not down",
+   "C": "The website is slow",
+   "D": "The server is down"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "HIR-R13",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "Q1 revenue was ₹80 lakh. Q2 grew 25% and Q3 fell 20% from Q2. What was Q3 revenue?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "₹85 lakh",
+   "B": "₹75 lakh",
+   "C": "₹100 lakh",
+   "D": "₹80 lakh"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "HIR-R14",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "Revenue grew from ₹100 crore to ₹121 crore over 2 years. What is the compound annual growth rate?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "10%",
+   "B": "10.5%",
+   "C": "11%",
+   "D": "21%"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "HIR-R15",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "A product's price rises 25%. By what percentage must consumption fall to keep spending the same?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "20%",
+   "B": "25%",
+   "C": "15%",
+   "D": "22.5%"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "HIR-R16",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "Fixed costs are ₹2,00,000. Each unit sells for ₹500 and costs ₹300 to make. How many units must be sold to break even?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "667",
+   "B": "1,250",
+   "C": "1,000",
+   "D": "400"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "HIR-R17",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "Regional sales are North 240, South 180, East 120 and West 60 units. What percentage of total sales comes from South?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "30%",
+   "B": "25%",
+   "C": "33.3%",
+   "D": "36%"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "HIR-R18",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "A:B = 2:3 and B:C = 4:5. What is A:B:C?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "2:12:15",
+   "B": "2:3:5",
+   "C": "8:12:15",
+   "D": "8:12:5"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "HIR-R19",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "12 people can finish a project in 18 days. After 6 days, 4 people leave. How many days does the whole project take?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "30",
+   "B": "24",
+   "C": "21",
+   "D": "27"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "HIR-R20",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "Goods are marked 40% above cost and sold at a 25% discount. What is the result?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "5% loss",
+   "B": "5% profit",
+   "C": "15% profit",
+   "D": "10% profit"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "HIR-R21",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "Tea at ₹200/kg is mixed with tea at ₹300/kg to get a blend worth ₹240/kg. In what ratio are they mixed?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "4:1",
+   "B": "1:1",
+   "C": "3:2",
+   "D": "2:3"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "HIR-R22",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "What is the interest on a ₹50,000 loan at 12% a year, compounded half-yearly, for 1 year?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "₹6,360",
+   "B": "₹6,180",
+   "C": "₹6,090",
+   "D": "₹6,000"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "HIR-R23",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "Trains 150 m and 100 m long run towards each other at 54 km/h and 36 km/h. How long do they take to pass each other?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "10 s",
+   "B": "25 s",
+   "C": "15 s",
+   "D": "12.5 s"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "HIR-R24",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Numerical",
+  "question": "3 of 10 bulbs are defective. If 2 are picked at random, what is the probability both work?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "49/100",
+   "B": "1/3",
+   "C": "7/15",
+   "D": "7/10"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "HIR-R25",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Choose the word closest in meaning to \"exacerbate\".",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Relieve",
+   "B": "Examine",
+   "C": "Exaggerate",
+   "D": "Worsen"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "HIR-R26",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Choose the opposite of \"prudent\".",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Careful",
+   "B": "Wise",
+   "C": "Thrifty",
+   "D": "Reckless"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "HIR-R27",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Which word means \"impossible to read\"?",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Illiterate",
+   "B": "Inaudible",
+   "C": "Illegible",
+   "D": "Ineligible"
+  },
+  "answer": "C"
+ },
+ {
+  "id": "HIR-R28",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Choose the word closest in meaning to \"equivocal\".",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Certain",
+   "B": "Ambiguous",
+   "C": "Clear",
+   "D": "Equal"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "HIR-R29",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Fill in the blank: The new policy will ___ all employees.",
+  "difficulty": "Medium",
+  "options": {
+   "A": "affect",
+   "B": "effects",
+   "C": "effect",
+   "D": "affects"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "HIR-R30",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Choose the opposite of \"lucid\".",
+  "difficulty": "Medium",
+  "options": {
+   "A": "Bright",
+   "B": "Simple",
+   "C": "Clear",
+   "D": "Obscure"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "HIR-R31",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Find the part with the error: \"Scarcely had the meeting begun / than the fire alarm / went off / loudly.\"",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Scarcely had the meeting begun",
+   "B": "than the fire alarm",
+   "C": "went off",
+   "D": "loudly"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "HIR-R32",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Fill in the blank: Despite the ___ evidence, the auditor refused to sign off until every figure was verified.",
+  "difficulty": "Hard",
+  "options": {
+   "A": "compelling",
+   "B": "flimsy",
+   "C": "missing",
+   "D": "irrelevant"
+  },
+  "answer": "A"
+ },
+ {
+  "id": "HIR-R33",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Embezzlement is to Fraud as Plagiarism is to ___",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Publication",
+   "B": "Theft",
+   "C": "Research",
+   "D": "Writing"
+  },
+  "answer": "B"
+ },
+ {
+  "id": "HIR-R34",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "What does \"cut corners\" mean?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Reduce staff",
+   "B": "Plan carefully",
+   "C": "Take a shorter route",
+   "D": "Do something cheaply or carelessly to save time or money"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "HIR-R35",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "What is the tone of: \"We regret to inform you that, after careful consideration, we will not proceed with your application\"?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Angry",
+   "B": "Sarcastic",
+   "C": "Casual",
+   "D": "Formal and polite"
+  },
+  "answer": "D"
+ },
+ {
+  "id": "HIR-R36",
+  "group": "hiring",
+  "type": "reasoning",
+  "category": "Verbal",
+  "question": "Which is the best version of \"Please revert back to me at the earliest\"?",
+  "difficulty": "Hard",
+  "options": {
+   "A": "Please revert back to me ASAP at the earliest.",
+   "B": "Please reply as soon as possible.",
+   "C": "Kindly revert back soon.",
+   "D": "Please revert back at the earliest."
+  },
+  "answer": "B"
+ },
+ {
+  "id": "HIR-S01",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Prioritisation",
+  "question": "Your own deadline is close and a colleague asks for help with an urgent task. What do you do?",
+  "options": {
+   "A": "Drop your work completely to help",
+   "B": "Explain your deadline, then offer help afterwards or suggest someone else",
+   "C": "Refuse rudely",
+   "D": "Help them and miss your deadline"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S02",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Communication",
+  "question": "Your manager gives an instruction you think is a mistake. What do you do?",
+  "options": {
+   "A": "Follow it silently",
+   "B": "Raise your concern respectfully and explain why",
+   "C": "Ignore the instruction",
+   "D": "Complain to colleagues"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S03",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Integrity",
+  "question": "You notice a colleague inflating their expense claims. What do you do?",
+  "options": {
+   "A": "Ignore it",
+   "B": "Start doing the same",
+   "C": "Report it through the proper channel",
+   "D": "Confront them in front of others"
+  },
+  "scores": {
+   "A": 0,
+   "B": 0,
+   "C": 3,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S04",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Customer focus",
+  "question": "A client is angry about a delay. What do you do?",
+  "options": {
+   "A": "Argue with the client",
+   "B": "Listen, apologise and give a realistic update",
+   "C": "Blame another team",
+   "D": "Promise a date you can't meet"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S05",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Accountability",
+  "question": "Your mistake cost the team time. What do you do?",
+  "options": {
+   "A": "Hide it",
+   "B": "Own it, tell your manager and suggest a fix",
+   "C": "Blame the process",
+   "D": "Fix it quietly"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S06",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Collaboration",
+  "question": "The team disagrees about the approach in a meeting. What do you do?",
+  "options": {
+   "A": "Push hard for your own idea",
+   "B": "Help the group compare the options using data",
+   "C": "Stay quiet",
+   "D": "Leave the meeting"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S07",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Learning agility",
+  "question": "You're given a task you have never done before. What do you do?",
+  "options": {
+   "A": "Refuse it",
+   "B": "Research it, try it and ask for guidance where needed",
+   "C": "Pretend you know how",
+   "D": "Wait for someone else to do it"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S08",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Workload management",
+  "question": "Your workload is too heavy. What do you do?",
+  "options": {
+   "A": "Work 16-hour days without telling anyone",
+   "B": "Ask your manager to help you prioritise",
+   "C": "Drop tasks without telling anyone",
+   "D": "Complain on social media"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S09",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Handling feedback",
+  "question": "You get critical feedback in your appraisal. What do you do?",
+  "options": {
+   "A": "Argue with your manager",
+   "B": "Ask for examples and make an improvement plan",
+   "C": "Accept it but change nothing",
+   "D": "Start looking for another job right away"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S10",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Teamwork",
+  "question": "A new teammate is struggling to fit in. What do you do?",
+  "options": {
+   "A": "Ignore it",
+   "B": "Include them and help them settle in",
+   "C": "Gossip about them",
+   "D": "Tell the manager they aren't a good fit"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S11",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Ethics",
+  "question": "Someone offers you a competitor's confidential information. What do you do?",
+  "options": {
+   "A": "Accept it",
+   "B": "Decline and report it as company policy requires",
+   "C": "Decline quietly",
+   "D": "Share it with your team"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 2,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S12",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Adaptability",
+  "question": "Priorities change halfway through a project. What do you do?",
+  "options": {
+   "A": "Complain about it",
+   "B": "Clarify the new priorities and re-plan",
+   "C": "Carry on with the old plan",
+   "D": "Wait to be told what to do"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S13",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Conflict",
+  "question": "A colleague takes credit for your work in a meeting. What do you do?",
+  "options": {
+   "A": "Confront them angrily in the meeting",
+   "B": "Speak to them privately and make sure your work is visible in future",
+   "C": "Never mention it",
+   "D": "Badmouth them to others"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S14",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Customer focus",
+  "question": "A customer asks something you don't know the answer to. What do you do?",
+  "options": {
+   "A": "Guess",
+   "B": "Say you'll find out and follow up",
+   "C": "Transfer them without explaining",
+   "D": "Ignore the question"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S15",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Reliability",
+  "question": "Your internet fails just before an important remote call. What do you do?",
+  "options": {
+   "A": "Skip the call",
+   "B": "Tell the team early and join by phone or another backup",
+   "C": "Join late without telling anyone",
+   "D": "Ask a colleague to cover for you"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 2
+  }
+ },
+ {
+  "id": "HIR-S16",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Communication",
+  "question": "Two managers give you conflicting tasks. What do you do?",
+  "options": {
+   "A": "Do whichever you prefer",
+   "B": "Ask both of them together to agree the priority",
+   "C": "Do both badly",
+   "D": "Ignore both"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S17",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Ownership",
+  "question": "You spot a safety or security risk outside your area of responsibility. What do you do?",
+  "options": {
+   "A": "Ignore it",
+   "B": "Report it to the right team",
+   "C": "Fix it yourself without telling anyone",
+   "D": "Post about it publicly"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S18",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Conflict",
+  "question": "A teammate keeps delivering late, which holds up your work. What do you do?",
+  "options": {
+   "A": "Complain to the manager first",
+   "B": "Talk to them privately, understand why and agree a solution",
+   "C": "Silently do their work",
+   "D": "Call them out in public"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S19",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Commitment",
+  "question": "You're asked to work on a weekend for an urgent release. What do you do?",
+  "options": {
+   "A": "Refuse outright",
+   "B": "Discuss the need and agree on time off later if possible",
+   "C": "Agree, then complain about it",
+   "D": "Agree, then not show up"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S20",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Professionalism",
+  "question": "You disagree with a company policy. What do you do?",
+  "options": {
+   "A": "Break the policy",
+   "B": "Give feedback through the proper channels",
+   "C": "Complain to customers",
+   "D": "Follow it without comment"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 2
+  }
+ },
+ {
+  "id": "HIR-S21",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Prioritisation",
+  "question": "Several of your tasks share the same deadline. What do you do?",
+  "options": {
+   "A": "Do the easiest first",
+   "B": "Prioritise by impact and keep people informed",
+   "C": "Work on them in random order",
+   "D": "Ask to extend every deadline"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S22",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Leadership",
+  "question": "A junior colleague makes a serious mistake. What do you do?",
+  "options": {
+   "A": "Scold them in public",
+   "B": "Help them fix it and coach them privately",
+   "C": "Report them to HR",
+   "D": "Fix it yourself and say nothing"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-P01",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I enjoy learning new tools and ways of working.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P02",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I like suggesting ideas to improve how things are done.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P03",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I am comfortable with change at work.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P04",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I prefer clear routines over new approaches.",
+  "reverse": true
+ },
+ {
+  "id": "HIR-P05",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I plan my work and meet deadlines.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P06",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I double-check my work for errors.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P07",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I sometimes start tasks without a clear plan.",
+  "reverse": true
+ },
+ {
+  "id": "HIR-P08",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I follow through on what I promise.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P09",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I enjoy presenting ideas to a group.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P10",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I build relationships easily with new colleagues.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P11",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I like taking charge when a team needs direction.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P12",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I prefer working alone to working with others.",
+  "reverse": true
+ },
+ {
+  "id": "HIR-P13",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I try to understand my colleagues' points of view.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P14",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I help teammates even when I am busy.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P15",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I find it hard to accept other people's ideas.",
+  "reverse": true
+ },
+ {
+  "id": "HIR-P16",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I give others credit for their work.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P17",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I stay calm under pressure.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P18",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I recover quickly from setbacks.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P19",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "Criticism stays with me for a long time.",
+  "reverse": true
+ },
+ {
+  "id": "HIR-P20",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I manage stress without it affecting my work.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-S23",
+  "group": "school",
+  "type": "situation",
+  "category": "Fairness",
+  "question": "Your teacher asks you to pick teams for a game. Your best friend is not very good at it. What do you do?",
+  "options": {
+   "A": "Pick your friend first anyway",
+   "B": "Pick fairly and make sure everyone gets a turn to play",
+   "C": "Pick only the best players",
+   "D": "Ask the teacher to pick instead"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 1,
+   "D": 2
+  }
+ },
+ {
+  "id": "SCH-S24",
+  "group": "school",
+  "type": "situation",
+  "category": "Responsibility",
+  "question": "You promised to feed your neighbour's cat, but your friends invite you to the park. What do you do?",
+  "options": {
+   "A": "Go to the park and feed the cat later if you remember",
+   "B": "Feed the cat first, then go to the park",
+   "C": "Ask a sibling to do it without telling the neighbour",
+   "D": "Skip the park"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 2
+  }
+ },
+ {
+  "id": "SCH-S25",
+  "group": "school",
+  "type": "situation",
+  "category": "Learning",
+  "question": "You keep getting the same type of maths question wrong. What do you do?",
+  "options": {
+   "A": "Skip those questions in future",
+   "B": "Ask the teacher to explain it again and practise a few more",
+   "C": "Copy the method from a friend's notebook",
+   "D": "Watch a video about it on your own"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 2
+  }
+ },
+ {
+  "id": "SCH-S26",
+  "group": "school",
+  "type": "situation",
+  "category": "Kindness",
+  "question": "A classmate drops their books in the corridor and some children laugh. What do you do?",
+  "options": {
+   "A": "Walk past quickly",
+   "B": "Help pick up the books",
+   "C": "Laugh along so you fit in",
+   "D": "Tell the others to stop laughing"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 2
+  }
+ },
+ {
+  "id": "SCH-S27",
+  "group": "school",
+  "type": "situation",
+  "category": "Honesty",
+  "question": "You scored more marks than you should have because the teacher made a mistake while checking. What do you do?",
+  "options": {
+   "A": "Keep quiet; it was the teacher's mistake",
+   "B": "Tell the teacher about the mistake",
+   "C": "Tell only your parents",
+   "D": "Wait to see if anyone else notices"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-S28",
+  "group": "school",
+  "type": "situation",
+  "category": "Self-control",
+  "question": "Your younger sibling breaks your favourite toy by accident. What do you do?",
+  "options": {
+   "A": "Shout at them",
+   "B": "Feel upset but accept it was an accident",
+   "C": "Break something of theirs",
+   "D": "Complain to your parents straight away"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-S29",
+  "group": "school",
+  "type": "situation",
+  "category": "Teamwork",
+  "question": "Your group wants to use an idea you think won't work. What do you do?",
+  "options": {
+   "A": "Go along with it silently",
+   "B": "Explain your concern and suggest a small change",
+   "C": "Refuse to help with the project",
+   "D": "Do your own version separately"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-S30",
+  "group": "school",
+  "type": "situation",
+  "category": "Safety",
+  "question": "An online friend you've never met asks for your home address. What do you do?",
+  "options": {
+   "A": "Share it because they seem nice",
+   "B": "Don't share it and tell a parent",
+   "C": "Give a wrong address",
+   "D": "Ask why they need it, then decide"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-S31",
+  "group": "school",
+  "type": "situation",
+  "category": "Time management",
+  "question": "You have three pieces of homework due tomorrow and little time. What do you do?",
+  "options": {
+   "A": "Do the easiest one only",
+   "B": "Plan time for each and start with the most important",
+   "C": "Stay up very late doing all of them",
+   "D": "Ask a friend to do one for you"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "SCH-S32",
+  "group": "school",
+  "type": "situation",
+  "category": "Leadership",
+  "question": "You are class monitor and the class is noisy while the teacher is away. What do you do?",
+  "options": {
+   "A": "Shout at everyone",
+   "B": "Calmly remind the class and suggest a quiet activity",
+   "C": "Write down everyone's names",
+   "D": "Join in the noise"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "SCH-S33",
+  "group": "school",
+  "type": "situation",
+  "category": "Resilience",
+  "question": "You were not selected for the school team. What do you do?",
+  "options": {
+   "A": "Give up the sport",
+   "B": "Ask the coach what to improve and keep practising",
+   "C": "Say the selection was unfair",
+   "D": "Try out for a different team instead"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 2
+  }
+ },
+ {
+  "id": "SCH-S34",
+  "group": "school",
+  "type": "situation",
+  "category": "Empathy",
+  "question": "Your friend is upset because their pet is ill. What do you do?",
+  "options": {
+   "A": "Change the topic to cheer them up",
+   "B": "Listen and ask how you can help",
+   "C": "Tell them it's only a pet",
+   "D": "Leave them alone for a while"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-S35",
+  "group": "school",
+  "type": "situation",
+  "category": "Respect",
+  "question": "An elderly person is standing on a crowded bus and you have a seat. What do you do?",
+  "options": {
+   "A": "Pretend not to notice",
+   "B": "Offer your seat",
+   "C": "Wait for someone else to offer",
+   "D": "Offer it only if they ask"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-S36",
+  "group": "school",
+  "type": "situation",
+  "category": "Integrity",
+  "question": "During a test, you see a classmate's answers clearly. What do you do?",
+  "options": {
+   "A": "Copy one answer you're unsure about",
+   "B": "Look away and do your own work",
+   "C": "Copy and change the words",
+   "D": "Tell the classmate to cover their paper later"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 2
+  }
+ },
+ {
+  "id": "SCH-S37",
+  "group": "school",
+  "type": "situation",
+  "category": "Communication",
+  "question": "You disagree with a friend about which film to watch. What do you do?",
+  "options": {
+   "A": "Insist on your choice",
+   "B": "Suggest taking turns choosing",
+   "C": "Watch theirs but sulk",
+   "D": "Go home"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "SCH-S38",
+  "group": "school",
+  "type": "situation",
+  "category": "Responsibility",
+  "question": "You borrowed a library book and lost it. What do you do?",
+  "options": {
+   "A": "Hope the library forgets",
+   "B": "Tell the librarian and offer to replace it",
+   "C": "Ask a friend to return a different book",
+   "D": "Search for it for a week, then tell them"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 2
+  }
+ },
+ {
+  "id": "SCH-S39",
+  "group": "school",
+  "type": "situation",
+  "category": "Cooperation",
+  "question": "Your sibling wants help with their homework while you're busy. What do you do?",
+  "options": {
+   "A": "Say no",
+   "B": "Agree a time to help after you finish",
+   "C": "Do their homework for them",
+   "D": "Help them right away and leave your work"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-S40",
+  "group": "school",
+  "type": "situation",
+  "category": "Managing feelings",
+  "question": "You feel very angry after an argument with a friend. What do you do?",
+  "options": {
+   "A": "Send them an angry message",
+   "B": "Take time to calm down, then talk",
+   "C": "Complain about them to others",
+   "D": "Avoid them for weeks"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "SCH-P21",
+  "group": "school",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I like asking 'why' about how things work.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P22",
+  "group": "school",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I enjoy art, music or making things.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P23",
+  "group": "school",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I like reading or hearing about other countries.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P24",
+  "group": "school",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I find new subjects boring.",
+  "reverse": true
+ },
+ {
+  "id": "SCH-P25",
+  "group": "school",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I keep my promises.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P26",
+  "group": "school",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I check my answers before handing in a test.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P27",
+  "group": "school",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I lose things often.",
+  "reverse": true
+ },
+ {
+  "id": "SCH-P28",
+  "group": "school",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I plan what to pack for school the night before.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P29",
+  "group": "school",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I like being the first to answer in class.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P30",
+  "group": "school",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I make new friends easily.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P31",
+  "group": "school",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I feel shy in big groups.",
+  "reverse": true
+ },
+ {
+  "id": "SCH-P32",
+  "group": "school",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I enjoy taking part in school events.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P33",
+  "group": "school",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I take turns without complaining.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P34",
+  "group": "school",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I say sorry when I am wrong.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P35",
+  "group": "school",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I get annoyed when others get attention.",
+  "reverse": true
+ },
+ {
+  "id": "SCH-P36",
+  "group": "school",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I like working in teams.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P37",
+  "group": "school",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I feel okay even when I make mistakes.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P38",
+  "group": "school",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "Small problems spoil my whole day.",
+  "reverse": true
+ },
+ {
+  "id": "SCH-P39",
+  "group": "school",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I sleep well before exams.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P40",
+  "group": "school",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I stay calm when someone teases me.",
+  "reverse": false
+ },
+ {
+  "id": "COL-S23",
+  "group": "college",
+  "type": "situation",
+  "category": "Integrity",
+  "question": "Your project partner suggests using code from an online repository without credit. What do you do?",
+  "options": {
+   "A": "Use it; everyone does",
+   "B": "Use it with proper credit or write your own",
+   "C": "Use it and change variable names",
+   "D": "Let your partner decide"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S24",
+  "group": "college",
+  "type": "situation",
+  "category": "Initiative",
+  "question": "Your class has no study group before a tough exam. What do you do?",
+  "options": {
+   "A": "Study alone as usual",
+   "B": "Start a group and share a simple plan",
+   "C": "Wait for someone else to start one",
+   "D": "Join an online forum instead"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 1,
+   "D": 2
+  }
+ },
+ {
+  "id": "COL-S25",
+  "group": "college",
+  "type": "situation",
+  "category": "Feedback",
+  "question": "A friend asks your honest opinion on a weak business plan. What do you do?",
+  "options": {
+   "A": "Say it's great to avoid hurting them",
+   "B": "Point out strengths and the main weaknesses with suggestions",
+   "C": "List every problem bluntly",
+   "D": "Avoid giving an opinion"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-S26",
+  "group": "college",
+  "type": "situation",
+  "category": "Resource management",
+  "question": "Your monthly budget runs out mid-month. What do you do?",
+  "options": {
+   "A": "Borrow from friends again",
+   "B": "Track spending, cut non-essentials and plan next month",
+   "C": "Use a credit app without checking terms",
+   "D": "Ask parents for extra money"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S27",
+  "group": "college",
+  "type": "situation",
+  "category": "Ethics",
+  "question": "You find the answers to an upcoming internal test in a shared folder. What do you do?",
+  "options": {
+   "A": "Look at them quickly",
+   "B": "Don't open them and inform the faculty",
+   "C": "Share with close friends only",
+   "D": "Ignore it and say nothing"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 2
+  }
+ },
+ {
+  "id": "COL-S28",
+  "group": "college",
+  "type": "situation",
+  "category": "Teamwork",
+  "question": "In a hackathon, a teammate's idea is chosen over yours. What do you do?",
+  "options": {
+   "A": "Do minimal work",
+   "B": "Commit fully and suggest improvements from your idea",
+   "C": "Argue to revisit the decision",
+   "D": "Work on your idea in parallel"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S29",
+  "group": "college",
+  "type": "situation",
+  "category": "Professionalism",
+  "question": "You're running late for an online interview. What do you do?",
+  "options": {
+   "A": "Join late without a word",
+   "B": "Email the interviewer before the start and give a realistic time",
+   "C": "Skip it and apologise later",
+   "D": "Join on time with a poor connection from a noisy place"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S30",
+  "group": "college",
+  "type": "situation",
+  "category": "Conflict",
+  "question": "Your group's WhatsApp chat turns into a heated argument. What do you do?",
+  "options": {
+   "A": "Leave the group",
+   "B": "Suggest discussing it calmly in person or on a call",
+   "C": "Take a side publicly",
+   "D": "Mute the chat and ignore it"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S31",
+  "group": "college",
+  "type": "situation",
+  "category": "Adaptability",
+  "question": "Your internship is suddenly moved to a different department. What do you do?",
+  "options": {
+   "A": "Ask to be moved back immediately",
+   "B": "Learn what the new team does and set goals with your mentor",
+   "C": "Do the minimum until it ends",
+   "D": "Complain to the college placement cell"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S32",
+  "group": "college",
+  "type": "situation",
+  "category": "Accountability",
+  "question": "Your club event had low attendance because you promoted it late. What do you do?",
+  "options": {
+   "A": "Blame the timing",
+   "B": "Own it and share what you'll do differently",
+   "C": "Say nothing",
+   "D": "Say it was a success anyway"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-S33",
+  "group": "college",
+  "type": "situation",
+  "category": "Wellbeing",
+  "question": "You're feeling burnt out during placement season. What do you do?",
+  "options": {
+   "A": "Push through without breaks",
+   "B": "Plan rest, talk to someone and reprioritise",
+   "C": "Stop applying for jobs",
+   "D": "Skip classes to recover"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S34",
+  "group": "college",
+  "type": "situation",
+  "category": "Networking",
+  "question": "A senior from your college works at a company you like. What do you do?",
+  "options": {
+   "A": "Ask them for a referral straight away",
+   "B": "Reach out politely to learn about their role first",
+   "C": "Do nothing; it feels awkward",
+   "D": "Send your CV without a message"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S35",
+  "group": "college",
+  "type": "situation",
+  "category": "Decision making",
+  "question": "You get a job offer and a chance at a master's programme. What do you do?",
+  "options": {
+   "A": "Pick whichever friends choose",
+   "B": "Compare both against your goals and talk to mentors",
+   "C": "Pick the higher salary without thinking",
+   "D": "Delay both until it's too late"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-S36",
+  "group": "college",
+  "type": "situation",
+  "category": "Leadership",
+  "question": "Your team misses a milestone because tasks weren't clear. What do you do?",
+  "options": {
+   "A": "Blame the slowest member",
+   "B": "Clarify roles and set short check-ins",
+   "C": "Do most of the work yourself",
+   "D": "Ask the professor for an extension only"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 1
+  }
+ },
+ {
+  "id": "COL-S37",
+  "group": "college",
+  "type": "situation",
+  "category": "Respect",
+  "question": "A classmate makes jokes about another student's accent. What do you do?",
+  "options": {
+   "A": "Laugh along",
+   "B": "Tell them it's not okay and support the student",
+   "C": "Ignore it",
+   "D": "Report it anonymously and do nothing else"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 2
+  }
+ },
+ {
+  "id": "COL-S38",
+  "group": "college",
+  "type": "situation",
+  "category": "Learning",
+  "question": "A new software tool is required for your final project and you've never used it. What do you do?",
+  "options": {
+   "A": "Ask to use a tool you know",
+   "B": "Take a short course and practise on small tasks",
+   "C": "Let a teammate handle all of it",
+   "D": "Start the project and learn as you go"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 2
+  }
+ },
+ {
+  "id": "COL-S39",
+  "group": "college",
+  "type": "situation",
+  "category": "Honesty",
+  "question": "Your CV template suggests listing skills you have only heard of. What do you do?",
+  "options": {
+   "A": "List them to look stronger",
+   "B": "List only skills you can demonstrate",
+   "C": "List them as 'beginner'",
+   "D": "Copy a friend's skill list"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 2,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-S40",
+  "group": "college",
+  "type": "situation",
+  "category": "Commitment",
+  "question": "You promised to help organise a fest but now have an exam the same week. What do you do?",
+  "options": {
+   "A": "Quietly stop attending meetings",
+   "B": "Tell the team early and agree a smaller role",
+   "C": "Do both and risk your exam",
+   "D": "Drop out at the last minute"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "COL-P21",
+  "group": "college",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I enjoy courses outside my main subject.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P22",
+  "group": "college",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I like experimenting with new apps or tools.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P23",
+  "group": "college",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I enjoy abstract ideas and theories.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P24",
+  "group": "college",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I prefer facts to imagination.",
+  "reverse": true
+ },
+ {
+  "id": "COL-P25",
+  "group": "college",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I keep a to-do list or planner.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P26",
+  "group": "college",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I prepare well before presentations.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P27",
+  "group": "college",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I get distracted easily when studying.",
+  "reverse": true
+ },
+ {
+  "id": "COL-P28",
+  "group": "college",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I keep my commitments to group projects.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P29",
+  "group": "college",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I speak up in class discussions.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P30",
+  "group": "college",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I enjoy organising events or meet-ups.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P31",
+  "group": "college",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I need a lot of time alone to recharge.",
+  "reverse": true
+ },
+ {
+  "id": "COL-P32",
+  "group": "college",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I find it easy to start conversations.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P33",
+  "group": "college",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I help classmates who are struggling.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P34",
+  "group": "college",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I avoid unnecessary arguments.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P35",
+  "group": "college",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I like to win debates even when I'm wrong.",
+  "reverse": true
+ },
+ {
+  "id": "COL-P36",
+  "group": "college",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I respect opinions I disagree with.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P37",
+  "group": "college",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I stay positive after a bad grade.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P38",
+  "group": "college",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I worry a lot about what others think of me.",
+  "reverse": true
+ },
+ {
+  "id": "COL-P39",
+  "group": "college",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I can focus even when stressed.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P40",
+  "group": "college",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I rarely feel overwhelmed.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-S23",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Customer focus",
+  "question": "A customer asks for a discount that you aren't allowed to give. What do you do?",
+  "options": {
+   "A": "Give it to keep them happy",
+   "B": "Explain politely and offer options within policy",
+   "C": "Refuse and end the conversation",
+   "D": "Promise to ask, without intending to"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S24",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Integrity",
+  "question": "Your manager asks you to report a target as met when it was narrowly missed. What do you do?",
+  "options": {
+   "A": "Report it as met",
+   "B": "Explain the risk and report the actual figure with context",
+   "C": "Report it as met but tell a colleague",
+   "D": "Ask HR to decide"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S25",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Collaboration",
+  "question": "Another team's delay is blocking your work. What do you do?",
+  "options": {
+   "A": "Escalate to senior management first",
+   "B": "Talk to their lead, understand the issue and agree a plan",
+   "C": "Wait until they finish",
+   "D": "Do their part yourself without asking"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S26",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Problem solving",
+  "question": "A process you use daily keeps causing errors. What do you do?",
+  "options": {
+   "A": "Keep fixing errors as they appear",
+   "B": "Find the cause and propose a fix to the team",
+   "C": "Complain about the process",
+   "D": "Stop using the process"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S27",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Communication",
+  "question": "You must share bad news about a delay with a client. What do you do?",
+  "options": {
+   "A": "Wait until they ask",
+   "B": "Inform them early with the reason and a new plan",
+   "C": "Send a short email with no details",
+   "D": "Ask your manager to tell them"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S28",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Learning agility",
+  "question": "Your company introduces new software you find confusing. What do you do?",
+  "options": {
+   "A": "Keep using the old method",
+   "B": "Use the training and ask colleagues for tips",
+   "C": "Complain that it's unnecessary",
+   "D": "Wait for others to learn it first"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S29",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Leadership",
+  "question": "Your team is demotivated after a failed project. What do you do?",
+  "options": {
+   "A": "Move on to the next project quickly",
+   "B": "Hold a short review, recognise effort and agree lessons",
+   "C": "Point out who made mistakes",
+   "D": "Give everyone a day off and say nothing"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S30",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Ethics",
+  "question": "A supplier offers you an expensive gift during a contract negotiation. What do you do?",
+  "options": {
+   "A": "Accept it; it's only a gift",
+   "B": "Decline politely and follow the gifts policy",
+   "C": "Accept and declare it later",
+   "D": "Accept and give it to the team"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S31",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Time management",
+  "question": "Your manager adds an urgent task when your day is already full. What do you do?",
+  "options": {
+   "A": "Accept and stay late without saying anything",
+   "B": "Ask which task can move so the urgent one fits",
+   "C": "Say you're too busy",
+   "D": "Accept and leave something unfinished"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S32",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Resilience",
+  "question": "Your proposal is rejected in a meeting. What do you do?",
+  "options": {
+   "A": "Stop suggesting ideas",
+   "B": "Ask for the reasons and improve it",
+   "C": "Argue until they agree",
+   "D": "Accept it and move on without asking"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S33",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Inclusion",
+  "question": "A colleague is always left out of team lunches. What do you do?",
+  "options": {
+   "A": "Nothing; it's personal time",
+   "B": "Invite them next time",
+   "C": "Ask others why they exclude them, then decide",
+   "D": "Tell the manager"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 2,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S34",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Accountability",
+  "question": "You promised a report by Friday but realise it won't be ready. What do you do?",
+  "options": {
+   "A": "Submit a rushed version on Friday",
+   "B": "Tell the stakeholder early and agree a new date",
+   "C": "Say nothing and submit Monday",
+   "D": "Blame missing data"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 0,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S35",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Data privacy",
+  "question": "A colleague asks you to email a customer list to their personal account. What do you do?",
+  "options": {
+   "A": "Send it; they're a colleague",
+   "B": "Refuse and explain the data policy",
+   "C": "Send it with a password",
+   "D": "Ask your manager first"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 2
+  }
+ },
+ {
+  "id": "HIR-S36",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Initiative",
+  "question": "You notice a gap in your team's documentation. What do you do?",
+  "options": {
+   "A": "Assume someone else will fix it",
+   "B": "Draft the missing part and share it",
+   "C": "Mention it in the next meeting only",
+   "D": "Complain about poor documentation"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S37",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Stress",
+  "question": "A system outage happens during your shift and customers are complaining. What do you do?",
+  "options": {
+   "A": "Panic and wait for help",
+   "B": "Follow the incident process and keep customers updated",
+   "C": "Turn off notifications",
+   "D": "Try random fixes yourself"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S38",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Feedback",
+  "question": "A colleague's work has repeated errors that affect yours. What do you do?",
+  "options": {
+   "A": "Fix them yourself every time",
+   "B": "Give them specific, private feedback and offer help",
+   "C": "Report them to the manager immediately",
+   "D": "Mention it publicly in a meeting"
+  },
+  "scores": {
+   "A": 1,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-S39",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Customer focus",
+  "question": "A long-time customer is rude to you on a call. What do you do?",
+  "options": {
+   "A": "Be rude back",
+   "B": "Stay calm, acknowledge the issue and focus on solving it",
+   "C": "Hang up",
+   "D": "Transfer them to someone else"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 0,
+   "D": 1
+  }
+ },
+ {
+  "id": "HIR-S40",
+  "group": "hiring",
+  "type": "situation",
+  "category": "Ownership",
+  "question": "You find a mistake in a report already sent to leadership. What do you do?",
+  "options": {
+   "A": "Hope nobody notices",
+   "B": "Send a correction promptly with a short note",
+   "C": "Fix it in the next report",
+   "D": "Ask a colleague to correct it quietly"
+  },
+  "scores": {
+   "A": 0,
+   "B": 3,
+   "C": 1,
+   "D": 0
+  }
+ },
+ {
+  "id": "HIR-P21",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I look for better ways to do routine tasks.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P22",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I enjoy working on unfamiliar problems.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P23",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I like learning from people in other teams.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P24",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I prefer not to change methods that already work.",
+  "reverse": true
+ },
+ {
+  "id": "HIR-P25",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I keep my workspace and files organised.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P26",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I prepare for meetings in advance.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P27",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I sometimes miss small details.",
+  "reverse": true
+ },
+ {
+  "id": "HIR-P28",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I finish tasks fully before starting new ones.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P29",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I enjoy networking with clients or partners.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P30",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I am comfortable speaking up in large meetings.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P31",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "Long meetings drain my energy.",
+  "reverse": true
+ },
+ {
+  "id": "HIR-P32",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I enjoy team brainstorming sessions.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P33",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I stay polite even when I disagree.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P34",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I enjoy mentoring newer colleagues.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P35",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I put my goals ahead of the team's.",
+  "reverse": true
+ },
+ {
+  "id": "HIR-P36",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I look for win-win solutions in conflicts.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P37",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I stay composed when plans change suddenly.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P38",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I get anxious before important presentations.",
+  "reverse": true
+ },
+ {
+  "id": "HIR-P39",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I keep calm with difficult customers.",
+  "reverse": false
+ },
+ {
+  "id": "HIR-P40",
+  "group": "hiring",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "I don't take setbacks personally.",
+  "reverse": false
+ }
+]
