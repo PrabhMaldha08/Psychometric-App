@@ -8,7 +8,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Open the link Streamlit prints, usually http://localhost:8501.
+Open the link Streamlit prints, usually http://localhost:8501/ .
 
 ## Test format
 
