@@ -1,3 +1,4 @@
+import os 
 """All settings in one place. Change values here, not in the engine code."""
 from pathlib import Path
 
@@ -7,7 +8,7 @@ MODEL_DIR = BASE_DIR / "models"
 QUESTION_BANK = DATA_DIR / "question_bank.json"
 DB_PATH = DATA_DIR / "results.db"
 
-ADMIN_PASSWORD = "change-me"  # change before using the admin page
+ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "VIQ")
 
 GROUPS = {"school": "School Students", "college": "College Students", "hiring": "Hiring Candidates"}
 TRAITS = ["Openness", "Conscientiousness", "Extraversion", "Agreeableness", "Emotional stability"]
