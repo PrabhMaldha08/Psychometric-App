@@ -2240,28 +2240,28 @@
   "group": "hiring",
   "type": "reasoning",
   "category": "Logical",
-  "question": "What comes next? 3, 5, 9, 17, 33, ___",
+  "question": "Look at this series: 7, 10, 8, 11, 9, 12, ___ What number should come next?",
   "difficulty": "Medium",
   "options": {
-   "A": "65",
-   "B": "63",
-   "C": "66",
-   "D": "64"
+   "A": "7",
+   "B": "10",
+   "C": "12",
+   "D": "13"
   },
-  "answer": "A"
+  "answer": "B"
  },
  {
   "id": "HIR-R02",
   "group": "hiring",
   "type": "reasoning",
   "category": "Logical",
-  "question": "What comes next? 7, 26, 63, 124, ___",
+  "question": "Look at this series: 36, 34, 30, 28, 24, ___ What number should come next?",
   "difficulty": "Medium",
   "options": {
-   "A": "216",
-   "B": "215",
-   "C": "225",
-   "D": "217"
+   "A": "20",
+   "B": "22",
+   "C": "23",
+   "D": "26"
   },
   "answer": "B"
  },
@@ -2270,13 +2270,13 @@
   "group": "hiring",
   "type": "reasoning",
   "category": "Logical",
-  "question": "Statements: All analysts are graduates. No graduate is a fresher. Some freshers are interns. Conclusions: I. No analyst is a fresher. II. Some interns are not graduates.",
+  "question": "SCD, TEF, UGH, ___, WKL — Which letters fill the blank?",
   "difficulty": "Medium",
   "options": {
-   "A": "Only I follows",
-   "B": "Only II follows",
-   "C": "Both follow",
-   "D": "Neither follows"
+   "A": "CMN",
+   "B": "UJI",
+   "C": "VIJ",
+   "D": "IJT"
   },
   "answer": "C"
  },
@@ -2285,58 +2285,58 @@
   "group": "hiring",
   "type": "reasoning",
   "category": "Logical",
-  "question": "In a code, each letter is replaced by the letter two places after it, and the word is then reversed. How is PLAN written?",
+  "question": "If 'MADRAS' is coded as 'NBESBT', how is 'BOMBAY' coded in that language?",
   "difficulty": "Medium",
   "options": {
-   "A": "PCMR",
-   "B": "QCNR",
-   "C": "PCNR",
-   "D": "RNCP"
+   "A": "CPNCBX",
+   "B": "CPNCBZ",
+   "C": "CPOCBZ",
+   "D": "CQOCBZ"
   },
-  "answer": "C"
+  "answer": "B"
  },
  {
   "id": "HIR-R05",
   "group": "hiring",
   "type": "reasoning",
   "category": "Logical",
-  "question": "A 4 × 4 × 4 cube is painted on all faces and cut into 64 small cubes. How many small cubes have no painted face?",
+  "question": "Odometer is to mileage as compass is to ___",
   "difficulty": "Medium",
   "options": {
-   "A": "24",
-   "B": "27",
-   "C": "8",
-   "D": "16"
+   "A": "Speed",
+   "B": "Hiking",
+   "C": "Needle",
+   "D": "Direction"
   },
-  "answer": "C"
+  "answer": "D"
  },
  {
   "id": "HIR-R06",
   "group": "hiring",
   "type": "reasoning",
   "category": "Logical",
-  "question": "If 1 March of a non-leap year is a Monday, what day is 1 May?",
+  "question": "Which word does NOT belong with the others? Tyre, Steering wheel, Engine, Car",
   "difficulty": "Medium",
   "options": {
-   "A": "Saturday",
-   "B": "Friday",
-   "C": "Thursday",
-   "D": "Sunday"
+   "A": "Tyre",
+   "B": "Steering wheel",
+   "C": "Engine",
+   "D": "Car"
   },
-  "answer": "A"
+  "answer": "D"
  },
  {
   "id": "HIR-R07",
   "group": "hiring",
   "type": "reasoning",
   "category": "Logical",
-  "question": "Seven employees sit in a row facing north. R is 4th from the left. T is second to the right of R. Q is immediately left of R. V is at the right end and P at the left end. U is not next to T. Who sits immediately left of T?",
+  "question": "Pointing to a photograph of a boy, Suresh said, 'He is the son of the only son of my mother.' How is Suresh related to that boy?",
   "difficulty": "Hard",
   "options": {
-   "A": "V",
-   "B": "R",
-   "C": "U",
-   "D": "S"
+   "A": "Brother",
+   "B": "Uncle",
+   "C": "Cousin",
+   "D": "Father"
   },
   "answer": "D"
  },
@@ -2345,28 +2345,28 @@
   "group": "hiring",
   "type": "reasoning",
   "category": "Logical",
-  "question": "What is the team's total monthly salary bill? Statement I: The team has 8 members. Statement II: The average salary is ₹60,000.",
+  "question": "Deepak walks 20 m towards North. He then turns left and walks 40 m. He again turns left and walks 20 m. Further, he moves 20 m after turning to the right. How far is he from his original position?",
   "difficulty": "Hard",
   "options": {
-   "A": "I alone is enough",
-   "B": "II alone is enough",
-   "C": "I and II together are needed",
-   "D": "Neither is enough"
+   "A": "20 m",
+   "B": "60 m",
+   "C": "30 m",
+   "D": "50 m"
   },
-  "answer": "C"
+  "answer": "B"
  },
  {
   "id": "HIR-R09",
   "group": "hiring",
   "type": "reasoning",
   "category": "Logical",
-  "question": "A is the father of B. B is the sister of C. D is the wife of A. E is the son of C. How is D related to E?",
+  "question": "Statements: All cars are cats. All fans are cats. Conclusions: I. All cars are fans. II. Some fans are cars.",
   "difficulty": "Hard",
   "options": {
-   "A": "Sister",
-   "B": "Aunt",
-   "C": "Mother",
-   "D": "Grandmother"
+   "A": "Only I follows",
+   "B": "Only II follows",
+   "C": "Either I or II follows",
+   "D": "Neither I nor II follows"
   },
   "answer": "D"
  },
@@ -2375,13 +2375,13 @@
   "group": "hiring",
   "type": "reasoning",
   "category": "Logical",
-  "question": "Company X's sales rose 20% after a new ad campaign, and the CEO credits the campaign. Which fact most weakens this claim?",
+  "question": "In a row of trees, one tree is fifth from either end of the row. How many trees are there in the row?",
   "difficulty": "Hard",
   "options": {
-   "A": "The campaign ran on TV and online",
-   "B": "The main competitor's product was recalled that quarter",
-   "C": "Sales staff got new training a year ago",
-   "D": "The campaign cost ₹50 lakh"
+   "A": "8",
+   "B": "9",
+   "C": "10",
+   "D": "11"
   },
   "answer": "B"
  },
@@ -2390,43 +2390,43 @@
   "group": "hiring",
   "type": "reasoning",
   "category": "Logical",
-  "question": "What is the angle between the hour and minute hands at 7:20?",
+  "question": "If 'P + Q' means 'P is the brother of Q', 'P x Q' means 'P is the father of Q', and 'P - Q' means 'P is the sister of Q', which shows 'S is the niece of T'?",
   "difficulty": "Hard",
   "options": {
-   "A": "100°",
-   "B": "120°",
-   "C": "90°",
-   "D": "110°"
+   "A": "T x M + S - K",
+   "B": "T + M x S - K",
+   "C": "K - S x M + T",
+   "D": "T x S + M - K"
   },
-  "answer": "A"
+  "answer": "B"
  },
  {
   "id": "HIR-R12",
   "group": "hiring",
   "type": "reasoning",
   "category": "Logical",
-  "question": "If the server is down, the website shows an error. The website is not showing an error. What follows?",
+  "question": "It was Sunday on Jan 1, 2006. What was the day of the week on Jan 1, 2010?",
   "difficulty": "Hard",
   "options": {
-   "A": "Cannot be determined",
-   "B": "The server is not down",
-   "C": "The website is slow",
-   "D": "The server is down"
+   "A": "Sunday",
+   "B": "Saturday",
+   "C": "Friday",
+   "D": "Wednesday"
   },
-  "answer": "B"
+  "answer": "C"
  },
  {
   "id": "HIR-R13",
   "group": "hiring",
   "type": "reasoning",
   "category": "Numerical",
-  "question": "Q1 revenue was ₹80 lakh. Q2 grew 25% and Q3 fell 20% from Q2. What was Q3 revenue?",
+  "question": "A train running at the speed of 60 km/hr crosses a pole in 9 seconds. What is the length of the train?",
   "difficulty": "Medium",
   "options": {
-   "A": "₹85 lakh",
-   "B": "₹75 lakh",
-   "C": "₹100 lakh",
-   "D": "₹80 lakh"
+   "A": "120 m",
+   "B": "180 m",
+   "C": "324 m",
+   "D": "150 m"
   },
   "answer": "D"
  },
@@ -2435,43 +2435,43 @@
   "group": "hiring",
   "type": "reasoning",
   "category": "Numerical",
-  "question": "Revenue grew from ₹100 crore to ₹121 crore over 2 years. What is the compound annual growth rate?",
+  "question": "A person crosses a 600 m long street in 5 minutes. What is his speed in km per hour?",
   "difficulty": "Medium",
   "options": {
-   "A": "10%",
-   "B": "10.5%",
-   "C": "11%",
-   "D": "21%"
+   "A": "3.6",
+   "B": "7.2",
+   "C": "8.4",
+   "D": "10"
   },
-  "answer": "A"
+  "answer": "B"
  },
  {
   "id": "HIR-R15",
   "group": "hiring",
   "type": "reasoning",
   "category": "Numerical",
-  "question": "A product's price rises 25%. By what percentage must consumption fall to keep spending the same?",
+  "question": "Alfred buys an old scooter for ₹4,500 and spends ₹500 on its repairs. If he sells the scooter for ₹5,600, what is his gain percent?",
   "difficulty": "Medium",
   "options": {
-   "A": "20%",
-   "B": "25%",
-   "C": "15%",
-   "D": "22.5%"
+   "A": "8%",
+   "B": "12%",
+   "C": "10%",
+   "D": "15%"
   },
-  "answer": "A"
+  "answer": "B"
  },
  {
   "id": "HIR-R16",
   "group": "hiring",
   "type": "reasoning",
   "category": "Numerical",
-  "question": "Fixed costs are ₹2,00,000. Each unit sells for ₹500 and costs ₹300 to make. How many units must be sold to break even?",
+  "question": "A sum of money at simple interest amounts to ₹815 in 3 years and to ₹854 in 4 years. The sum is:",
   "difficulty": "Medium",
   "options": {
-   "A": "667",
-   "B": "1,250",
-   "C": "1,000",
-   "D": "400"
+   "A": "₹650",
+   "B": "₹690",
+   "C": "₹698",
+   "D": "₹700"
   },
   "answer": "C"
  },
@@ -2480,28 +2480,28 @@
   "group": "hiring",
   "type": "reasoning",
   "category": "Numerical",
-  "question": "Regional sales are North 240, South 180, East 120 and West 60 units. What percentage of total sales comes from South?",
+  "question": "The average of 20 numbers is zero. Of them, at the most, how many may be greater than zero?",
   "difficulty": "Medium",
   "options": {
-   "A": "30%",
-   "B": "25%",
-   "C": "33.3%",
-   "D": "36%"
+   "A": "0",
+   "B": "1",
+   "C": "10",
+   "D": "19"
   },
-  "answer": "A"
+  "answer": "D"
  },
  {
   "id": "HIR-R18",
   "group": "hiring",
   "type": "reasoning",
   "category": "Numerical",
-  "question": "A:B = 2:3 and B:C = 4:5. What is A:B:C?",
+  "question": "Two students appeared at an examination. One of them secured 9 marks more than the other and his marks were 56% of the sum of their marks. The marks obtained by them are:",
   "difficulty": "Medium",
   "options": {
-   "A": "2:12:15",
-   "B": "2:3:5",
-   "C": "8:12:15",
-   "D": "8:12:5"
+   "A": "39, 30",
+   "B": "41, 32",
+   "C": "42, 33",
+   "D": "43, 34"
   },
   "answer": "C"
  },
@@ -2510,90 +2510,90 @@
   "group": "hiring",
   "type": "reasoning",
   "category": "Numerical",
-  "question": "12 people can finish a project in 18 days. After 6 days, 4 people leave. How many days does the whole project take?",
+  "question": "A can do a work in 15 days and B in 20 days. If they work on it together for 4 days, then the fraction of the work that is left is:",
   "difficulty": "Hard",
   "options": {
-   "A": "30",
-   "B": "24",
-   "C": "21",
-   "D": "27"
+   "A": "1/4",
+   "B": "1/10",
+   "C": "7/15",
+   "D": "8/15"
   },
-  "answer": "B"
+  "answer": "D"
  },
  {
   "id": "HIR-R20",
   "group": "hiring",
   "type": "reasoning",
   "category": "Numerical",
-  "question": "Goods are marked 40% above cost and sold at a 25% discount. What is the result?",
+  "question": "A father said to his son, 'I was as old as you are at the present at the time of your birth.' If the father's age is 38 years now, the son's age five years back was:",
   "difficulty": "Hard",
   "options": {
-   "A": "5% loss",
-   "B": "5% profit",
-   "C": "15% profit",
-   "D": "10% profit"
+   "A": "14 years",
+   "B": "19 years",
+   "C": "33 years",
+   "D": "38 years"
   },
-  "answer": "B"
+  "answer": "A"
  },
  {
   "id": "HIR-R21",
   "group": "hiring",
   "type": "reasoning",
   "category": "Numerical",
-  "question": "Tea at ₹200/kg is mixed with tea at ₹300/kg to get a blend worth ₹240/kg. In what ratio are they mixed?",
+  "question": "The ratio between the perimeter and the breadth of a rectangle is 5 : 1. If the area of the rectangle is 216 sq. cm, what is the length of the rectangle?",
   "difficulty": "Hard",
   "options": {
-   "A": "4:1",
-   "B": "1:1",
-   "C": "3:2",
-   "D": "2:3"
+   "A": "16 cm",
+   "B": "18 cm",
+   "C": "24 cm",
+   "D": "28 cm"
   },
-  "answer": "C"
+  "answer": "B"
  },
  {
   "id": "HIR-R22",
   "group": "hiring",
   "type": "reasoning",
   "category": "Numerical",
-  "question": "What is the interest on a ₹50,000 loan at 12% a year, compounded half-yearly, for 1 year?",
+  "question": "A vendor bought toffees at 6 for a rupee. How many for a rupee must he sell to gain 20%?",
   "difficulty": "Hard",
   "options": {
-   "A": "₹6,360",
-   "B": "₹6,180",
-   "C": "₹6,090",
-   "D": "₹6,000"
+   "A": "3",
+   "B": "4",
+   "C": "5",
+   "D": "6"
   },
-  "answer": "B"
+  "answer": "C"
  },
  {
   "id": "HIR-R23",
   "group": "hiring",
   "type": "reasoning",
   "category": "Numerical",
-  "question": "Trains 150 m and 100 m long run towards each other at 54 km/h and 36 km/h. How long do they take to pass each other?",
+  "question": "In a lottery, there are 10 prizes and 25 blanks. A lottery is drawn at random. What is the probability of getting a prize?",
   "difficulty": "Hard",
   "options": {
-   "A": "10 s",
-   "B": "25 s",
-   "C": "15 s",
-   "D": "12.5 s"
+   "A": "1/10",
+   "B": "2/5",
+   "C": "2/7",
+   "D": "5/7"
   },
-  "answer": "A"
+  "answer": "C"
  },
  {
   "id": "HIR-R24",
   "group": "hiring",
   "type": "reasoning",
   "category": "Numerical",
-  "question": "3 of 10 bulbs are defective. If 2 are picked at random, what is the probability both work?",
+  "question": "Seats for Mathematics, Physics and Biology in a school are in the ratio 5 : 7 : 8. There is a proposal to increase these seats by 40%, 50% and 75% respectively. What will be the ratio of increased seats?",
   "difficulty": "Hard",
   "options": {
-   "A": "49/100",
-   "B": "1/3",
-   "C": "7/15",
-   "D": "7/10"
+   "A": "2 : 3 : 4",
+   "B": "6 : 7 : 8",
+   "C": "6 : 8 : 9",
+   "D": "4 : 5 : 6"
   },
-  "answer": "C"
+  "answer": "A"
  },
  {
   "id": "HIR-R25",
@@ -2780,418 +2780,506 @@
   "group": "hiring",
   "type": "situation",
   "category": "Prioritisation",
-  "question": "Your own deadline is close and a colleague asks for help with an urgent task. What do you do?",
+  "question": "Your own sprint deliverable is due in three hours, and a teammate asks for urgent help debugging a production issue. How do you handle it?",
   "options": {
-   "A": "Drop your work completely to help",
-   "B": "Explain your deadline, then offer help afterwards or suggest someone else",
-   "C": "Refuse rudely",
-   "D": "Help them and miss your deadline"
+   "A": "Drop your deliverable completely and spend the afternoon on the bug",
+   "B": "Check severity, give a quick pointer if fast, or coordinate a clear handover while protecting critical deadlines",
+   "C": "Turn them down curtly because your own task is due",
+   "D": "Try to finish both at once without updating anyone on potential delay"
   },
   "scores": {
    "A": 1,
    "B": 3,
    "C": 0,
-   "D": 0
-  }
+   "D": 1
+  },
+  "targets": [
+   "Software Developer",
+   "Team Lead / Manager"
+  ]
  },
  {
   "id": "HIR-S02",
   "group": "hiring",
   "type": "situation",
   "category": "Communication",
-  "question": "Your manager gives an instruction you think is a mistake. What do you do?",
+  "question": "Your manager asks you to ship a workflow that you believe contains a flaw affecting downstream reports. What do you do?",
   "options": {
-   "A": "Follow it silently",
-   "B": "Raise your concern respectfully and explain why",
-   "C": "Ignore the instruction",
-   "D": "Complain to colleagues"
+   "A": "Implement it silently without raising any concern",
+   "B": "Raise the specific risk clearly with evidence and propose a practical alternative",
+   "C": "Refuse to build it and escalate immediately over your manager's head",
+   "D": "Vent to peers in chat rather than addressing it directly"
   },
   "scores": {
    "A": 1,
    "B": 3,
    "C": 0,
    "D": 0
-  }
+  },
+  "targets": [
+   "Business Analyst",
+   "Data Analyst"
+  ]
  },
  {
   "id": "HIR-S03",
   "group": "hiring",
   "type": "situation",
   "category": "Integrity",
-  "question": "You notice a colleague inflating their expense claims. What do you do?",
+  "question": "You notice recurring discrepancies in vendor reimbursement bills submitted by a colleague. How do you respond?",
   "options": {
-   "A": "Ignore it",
-   "B": "Start doing the same",
-   "C": "Report it through the proper channel",
-   "D": "Confront them in front of others"
+   "A": "Look the other way since it does not directly affect your budget",
+   "B": "Document what you observed and report it through the proper compliance or finance channel",
+   "C": "Confront the colleague aggressively in front of the team",
+   "D": "Start padding your own claims to match"
   },
   "scores": {
    "A": 0,
-   "B": 0,
-   "C": 3,
-   "D": 1
-  }
+   "B": 3,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Finance / Accounts Executive",
+   "Admin / Back Office Executive"
+  ]
  },
  {
   "id": "HIR-S04",
   "group": "hiring",
   "type": "situation",
   "category": "Customer focus",
-  "question": "A client is angry about a delay. What do you do?",
+  "question": "A key client is frustrated because an implementation milestone slipped by four days. What is your first move?",
   "options": {
-   "A": "Argue with the client",
-   "B": "Listen, apologise and give a realistic update",
-   "C": "Blame another team",
-   "D": "Promise a date you can't meet"
+   "A": "Argue that the delay happened due to the client's late feedback",
+   "B": "Acknowledge the impact transparently, share the root cause, and give a realistic revised timeline",
+   "C": "Promise delivery tomorrow even though testing is not done",
+   "D": "Avoid replying until the feature is completely ready"
   },
   "scores": {
    "A": 0,
    "B": 3,
-   "C": 0,
-   "D": 1
-  }
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Sales Executive",
+   "Customer Support Executive"
+  ]
  },
  {
   "id": "HIR-S05",
   "group": "hiring",
   "type": "situation",
   "category": "Accountability",
-  "question": "Your mistake cost the team time. What do you do?",
+  "question": "A query filter you wrote caused an inaccurate metric to appear in a weekly leadership deck. What do you do?",
   "options": {
-   "A": "Hide it",
-   "B": "Own it, tell your manager and suggest a fix",
-   "C": "Blame the process",
-   "D": "Fix it quietly"
+   "A": "Hide the error and quietly fix the file before next week",
+   "B": "Own the mistake immediately, alert stakeholders, publish corrected figures, and add a check",
+   "C": "Blame the raw data source for being messy",
+   "D": "Wait until someone in the meeting points it out"
   },
   "scores": {
-   "A": 0,
+   "A": 1,
    "B": 3,
    "C": 0,
-   "D": 1
-  }
+   "D": 0
+  },
+  "targets": [
+   "Data Analyst",
+   "Business Analyst"
+  ]
  },
  {
   "id": "HIR-S06",
   "group": "hiring",
   "type": "situation",
   "category": "Collaboration",
-  "question": "The team disagrees about the approach in a meeting. What do you do?",
+  "question": "Engineering, design, and business stakeholders are deadlocked over two approaches for a new feature. How do you help move forward?",
   "options": {
-   "A": "Push hard for your own idea",
-   "B": "Help the group compare the options using data",
-   "C": "Stay quiet",
-   "D": "Leave the meeting"
+   "A": "Push relentlessly for your preferred option until others give in",
+   "B": "Map each option against user impact, effort, and business goals so the team can decide objectively",
+   "C": "Stay silent and let senior voices argue it out",
+   "D": "Build a partial workaround on your own without alignment"
   },
   "scores": {
    "A": 1,
    "B": 3,
    "C": 1,
    "D": 0
-  }
+  },
+  "targets": [
+   "Product Manager",
+   "Business Analyst"
+  ]
  },
  {
   "id": "HIR-S07",
   "group": "hiring",
   "type": "situation",
   "category": "Learning agility",
-  "question": "You're given a task you have never done before. What do you do?",
+  "question": "You are assigned to work with an unfamiliar analytics stack or API that you have never used before. How do you start?",
   "options": {
-   "A": "Refuse it",
-   "B": "Research it, try it and ask for guidance where needed",
-   "C": "Pretend you know how",
-   "D": "Wait for someone else to do it"
+   "A": "Say you cannot take the task because it is outside your past experience",
+   "B": "Read the core docs, build a small proof-of-concept, and ask targeted questions when stuck",
+   "C": "Guess syntax and copy-paste snippets without testing edge cases",
+   "D": "Wait passively for a training workshop to be scheduled"
   },
   "scores": {
    "A": 0,
    "B": 3,
-   "C": 0,
-   "D": 1
-  }
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Software Developer",
+   "Data Analyst"
+  ]
  },
  {
   "id": "HIR-S08",
   "group": "hiring",
   "type": "situation",
   "category": "Workload management",
-  "question": "Your workload is too heavy. What do you do?",
+  "question": "Incoming tickets and ad-hoc requests exceed what you can deliver accurately within normal hours. What do you do?",
   "options": {
-   "A": "Work 16-hour days without telling anyone",
-   "B": "Ask your manager to help you prioritise",
-   "C": "Drop tasks without telling anyone",
-   "D": "Complain on social media"
+   "A": "Work unsustainable overtime every night without flagging capacity limits",
+   "B": "Share your current queue and effort estimates with your lead to reprioritise tasks",
+   "C": "Silently let low-visibility tasks slip past deadlines",
+   "D": "Complain to other departments that their requests are unreasonable"
   },
   "scores": {
    "A": 1,
    "B": 3,
    "C": 0,
    "D": 0
-  }
+  },
+  "targets": [
+   "Operations Executive",
+   "Admin / Back Office Executive"
+  ]
  },
  {
   "id": "HIR-S09",
   "group": "hiring",
   "type": "situation",
   "category": "Handling feedback",
-  "question": "You get critical feedback in your appraisal. What do you do?",
+  "question": "During a review, your lead points out that your written updates are too technical and hard for non-technical stakeholders to scan. How do you respond?",
   "options": {
-   "A": "Argue with your manager",
-   "B": "Ask for examples and make an improvement plan",
-   "C": "Accept it but change nothing",
-   "D": "Start looking for another job right away"
+   "A": "Defend the technical detail because accuracy matters most",
+   "B": "Ask for an example, put a crisp executive summary up front, and keep technical details in a appendix",
+   "C": "Stop writing updates and rely only on verbal meetings",
+   "D": "Take it personally and pull back from cross-team discussions"
   },
   "scores": {
-   "A": 0,
+   "A": 1,
    "B": 3,
-   "C": 1,
+   "C": 0,
    "D": 0
-  }
+  },
+  "targets": [
+   "Business Analyst",
+   "Product Manager"
+  ]
  },
  {
   "id": "HIR-S10",
   "group": "hiring",
   "type": "situation",
   "category": "Teamwork",
-  "question": "A new teammate is struggling to fit in. What do you do?",
+  "question": "A newly joined team member seems hesitant to speak up and is struggling with local tools and norms. What do you do?",
   "options": {
-   "A": "Ignore it",
-   "B": "Include them and help them settle in",
-   "C": "Gossip about them",
-   "D": "Tell the manager they aren't a good fit"
+   "A": "Assume they will figure things out on their own over time",
+   "B": "Check in informally, share helpful context/docs, and pair them on a starter task",
+   "C": "Point out their slow ramp-up to the manager right away",
+   "D": "Do their tasks for them so team velocity stays high"
   },
   "scores": {
    "A": 1,
    "B": 3,
    "C": 0,
-   "D": 0
-  }
+   "D": 1
+  },
+  "targets": [
+   "HR Executive",
+   "Teacher / Trainer"
+  ]
  },
  {
   "id": "HIR-S11",
   "group": "hiring",
   "type": "situation",
   "category": "Ethics",
-  "question": "Someone offers you a competitor's confidential information. What do you do?",
+  "question": "A prospective client or vendor offers internal pricing/roadmap details from a competitor in exchange for a contract. What do you do?",
   "options": {
-   "A": "Accept it",
-   "B": "Decline and report it as company policy requires",
-   "C": "Decline quietly",
-   "D": "Share it with your team"
+   "A": "Accept the information to gain an edge in negotiations",
+   "B": "Politely decline, avoid using the info, and flag it according to company ethics guidelines",
+   "C": "Take notes quietly and share them only with one close colleague",
+   "D": "Make a scene in the meeting and end the call abruptly"
   },
   "scores": {
    "A": 0,
    "B": 3,
-   "C": 2,
-   "D": 0
-  }
+   "C": 0,
+   "D": 1
+  },
+  "targets": [
+   "Sales Executive",
+   "Finance / Accounts Executive"
+  ]
  },
  {
   "id": "HIR-S12",
   "group": "hiring",
   "type": "situation",
   "category": "Adaptability",
-  "question": "Priorities change halfway through a project. What do you do?",
+  "question": "Halfway through a two-week sprint, market feedback shifts the top priority to a different user flow. How do you react?",
   "options": {
-   "A": "Complain about it",
-   "B": "Clarify the new priorities and re-plan",
-   "C": "Carry on with the old plan",
-   "D": "Wait to be told what to do"
+   "A": "Resist the change and insist on finishing the original scope first",
+   "B": "Clarify what must pause vs. finish, salvage reusable work, and update the plan",
+   "C": "Scrap everything in panic and start over without checking dependencies",
+   "D": "Wait for instructions without checking how current tasks are affected"
   },
   "scores": {
-   "A": 0,
+   "A": 1,
    "B": 3,
    "C": 0,
    "D": 1
-  }
+  },
+  "targets": [
+   "Product Manager",
+   "Software Developer"
+  ]
  },
  {
   "id": "HIR-S13",
   "group": "hiring",
   "type": "situation",
   "category": "Conflict",
-  "question": "A colleague takes credit for your work in a meeting. What do you do?",
+  "question": "A colleague presents a joint analysis or deck in a stakeholder call without crediting your contribution. How do you address it?",
   "options": {
-   "A": "Confront them angrily in the meeting",
-   "B": "Speak to them privately and make sure your work is visible in future",
-   "C": "Never mention it",
-   "D": "Badmouth them to others"
+   "A": "Interrupt them during the meeting to call out the omission",
+   "B": "Speak with them privately afterward to align on credit and clear ownership going forward",
+   "C": "Hold resentment and stop collaborating with them",
+   "D": "Gossip about it with other team members"
   },
   "scores": {
    "A": 0,
    "B": 3,
-   "C": 1,
+   "C": 0,
    "D": 0
-  }
+  },
+  "targets": [
+   "Team Lead / Manager",
+   "HR Executive"
+  ]
  },
  {
   "id": "HIR-S14",
   "group": "hiring",
   "type": "situation",
   "category": "Customer focus",
-  "question": "A customer asks something you don't know the answer to. What do you do?",
+  "question": "A customer asks a technical or policy question you are not 100% sure about during a live call. What do you do?",
   "options": {
-   "A": "Guess",
-   "B": "Say you'll find out and follow up",
-   "C": "Transfer them without explaining",
-   "D": "Ignore the question"
+   "A": "Give a confident guess so you do not sound unsure",
+   "B": "Say clearly you will verify with the right specialist and follow up by a specific time",
+   "C": "Transfer the call abruptly without context",
+   "D": "Tell the customer they should check the FAQ page themselves"
   },
   "scores": {
    "A": 0,
    "B": 3,
    "C": 1,
    "D": 0
-  }
+  },
+  "targets": [
+   "Customer Support Executive",
+   "Sales Executive"
+  ]
  },
  {
   "id": "HIR-S15",
   "group": "hiring",
   "type": "situation",
   "category": "Reliability",
-  "question": "Your internet fails just before an important remote call. What do you do?",
+  "question": "Ten minutes before an important client demo or presentation, your primary laptop or internet connection fails. What do you do?",
   "options": {
-   "A": "Skip the call",
-   "B": "Tell the team early and join by phone or another backup",
-   "C": "Join late without telling anyone",
-   "D": "Ask a colleague to cover for you"
+   "A": "Cancel at the last second without offering an alternative",
+   "B": "Notify the host immediately, switch to mobile hotspot/phone/backup deck, and keep the session moving",
+   "C": "Join 20 minutes late without sending any message",
+   "D": "Let a teammate wing the entire demo without prior briefing"
   },
   "scores": {
    "A": 0,
    "B": 3,
    "C": 0,
-   "D": 2
-  }
+   "D": 1
+  },
+  "targets": [
+   "Sales Executive",
+   "Operations Executive"
+  ]
  },
  {
   "id": "HIR-S16",
   "group": "hiring",
   "type": "situation",
   "category": "Communication",
-  "question": "Two managers give you conflicting tasks. What do you do?",
+  "question": "Two managers give you conflicting urgent requests with the same end-of-day deadline. What do you do?",
   "options": {
-   "A": "Do whichever you prefer",
-   "B": "Ask both of them together to agree the priority",
-   "C": "Do both badly",
-   "D": "Ignore both"
+   "A": "Pick whichever manager you feel more comfortable with and ignore the other",
+   "B": "Bring the conflict to both managers transparently with trade-offs so they align on priority",
+   "C": "Rush both tasks and deliver sloppy, unchecked work",
+   "D": "Do neither until someone follows up"
   },
   "scores": {
    "A": 0,
    "B": 3,
    "C": 1,
    "D": 0
-  }
+  },
+  "targets": [
+   "Business Analyst",
+   "Operations Executive"
+  ]
  },
  {
   "id": "HIR-S17",
   "group": "hiring",
   "type": "situation",
   "category": "Ownership",
-  "question": "You spot a safety or security risk outside your area of responsibility. What do you do?",
+  "question": "You spot an exposed data permission, billing bug, or workplace safety hazard outside your immediate task list. What do you do?",
   "options": {
-   "A": "Ignore it",
-   "B": "Report it to the right team",
-   "C": "Fix it yourself without telling anyone",
-   "D": "Post about it publicly"
+   "A": "Ignore it because it is not in your job description",
+   "B": "Flag it promptly to the responsible owner/security/ops lead with clear details to reproduce",
+   "C": "Make ad-hoc changes to live systems or records without approval",
+   "D": "Post complaints about it in a general group chat"
   },
   "scores": {
    "A": 0,
    "B": 3,
-   "C": 1,
+   "C": 0,
    "D": 0
-  }
+  },
+  "targets": [
+   "Software Developer",
+   "Admin / Back Office Executive"
+  ]
  },
  {
   "id": "HIR-S18",
   "group": "hiring",
   "type": "situation",
   "category": "Conflict",
-  "question": "A teammate keeps delivering late, which holds up your work. What do you do?",
+  "question": "A teammate's repeated late handoffs are squeezing your review and testing window before launch. How do you handle it?",
   "options": {
-   "A": "Complain to the manager first",
-   "B": "Talk to them privately, understand why and agree a solution",
-   "C": "Silently do their work",
-   "D": "Call them out in public"
+   "A": "Publicly call out their delays in the team stand-up",
+   "B": "Have a constructive 1-on-1 to understand blockers and agree on earlier intermediate check-ins",
+   "C": "Silently absorb all stress and complain behind their back",
+   "D": "Escalate to leadership immediately without speaking to the teammate first"
   },
   "scores": {
-   "A": 1,
+   "A": 0,
    "B": 3,
-   "C": 1,
-   "D": 0
-  }
+   "C": 0,
+   "D": 1
+  },
+  "targets": [
+   "Team Lead / Manager",
+   "Product Manager"
+  ]
  },
  {
   "id": "HIR-S19",
   "group": "hiring",
   "type": "situation",
   "category": "Commitment",
-  "question": "You're asked to work on a weekend for an urgent release. What do you do?",
+  "question": "A critical release or client launch requires weekend support from the team. How do you approach it?",
   "options": {
-   "A": "Refuse outright",
-   "B": "Discuss the need and agree on time off later if possible",
-   "C": "Agree, then complain about it",
-   "D": "Agree, then not show up"
+   "A": "Refuse flatly without checking what is actually needed",
+   "B": "Clarify exact time windows and deliverables, pitch in reliably, and coordinate recovery time if appropriate",
+   "C": "Agree verbally but go offline during the agreed support window",
+   "D": "Agree while complaining loudly to everyone on the team"
   },
   "scores": {
    "A": 1,
    "B": 3,
-   "C": 1,
+   "C": 0,
    "D": 0
-  }
+  },
+  "targets": [
+   "Software Developer",
+   "Operations Executive"
+  ]
  },
  {
   "id": "HIR-S20",
   "group": "hiring",
   "type": "situation",
   "category": "Professionalism",
-  "question": "You disagree with a company policy. What do you do?",
+  "question": "You strongly disagree with a new company policy on work hours or expenses. How do you act?",
   "options": {
-   "A": "Break the policy",
-   "B": "Give feedback through the proper channels",
-   "C": "Complain to customers",
-   "D": "Follow it without comment"
+   "A": "Quietly bypass the policy and hope nobody notices",
+   "B": "Follow the policy while sharing constructive feedback through official channels or town halls",
+   "C": "Discuss it negatively with external clients or candidates",
+   "D": "Encourage others to ignore the policy"
   },
   "scores": {
    "A": 0,
    "B": 3,
    "C": 0,
-   "D": 2
-  }
+   "D": 0
+  },
+  "targets": [
+   "HR Executive",
+   "Admin / Back Office Executive"
+  ]
  },
  {
   "id": "HIR-S21",
   "group": "hiring",
   "type": "situation",
   "category": "Prioritisation",
-  "question": "Several of your tasks share the same deadline. What do you do?",
+  "question": "You have four deliverables due this week: a bug fix blocking users, a routine report, a nice-to-have UI tweak, and a future deck. What order do you take?",
   "options": {
-   "A": "Do the easiest first",
-   "B": "Prioritise by impact and keep people informed",
-   "C": "Work on them in random order",
-   "D": "Ask to extend every deadline"
+   "A": "Start with the UI tweak and slide deck because they feel lighter",
+   "B": "Prioritise the user-blocking bug fix and routine report first, and communicate timing on the rest",
+   "C": "Work on all four a little bit each day without finishing any",
+   "D": "Ask for extensions on all four before starting"
   },
   "scores": {
    "A": 1,
    "B": 3,
    "C": 0,
    "D": 1
-  }
+  },
+  "targets": [
+   "Product Manager",
+   "Operations Executive"
+  ]
  },
  {
   "id": "HIR-S22",
   "group": "hiring",
   "type": "situation",
   "category": "Leadership",
-  "question": "A junior colleague makes a serious mistake. What do you do?",
+  "question": "A junior team member makes a costly mistake on a deliverable they were learning. How do you respond?",
   "options": {
-   "A": "Scold them in public",
-   "B": "Help them fix it and coach them privately",
-   "C": "Report them to HR",
-   "D": "Fix it yourself and say nothing"
+   "A": "Reprimand them harshly in front of others so it does not happen again",
+   "B": "Help contain the impact, coach them privately on why it happened, and set a clearer review step",
+   "C": "Take over every small task yourself and stop delegating to them",
+   "D": "Ignore it completely without giving guidance"
   },
   "scores": {
    "A": 0,
    "B": 3,
    "C": 1,
-   "D": 1
-  }
+   "D": 0
+  },
+  "targets": [
+   "Team Lead / Manager",
+   "Teacher / Trainer"
+  ]
  },
  {
   "id": "HIR-P01",
@@ -4362,342 +4450,414 @@
   "group": "hiring",
   "type": "situation",
   "category": "Customer focus",
-  "question": "A customer asks for a discount that you aren't allowed to give. What do you do?",
+  "question": "A prospect asks for a custom discount or feature commitment that goes beyond your approved authority. What do you do?",
   "options": {
-   "A": "Give it to keep them happy",
-   "B": "Explain politely and offer options within policy",
-   "C": "Refuse and end the conversation",
-   "D": "Promise to ask, without intending to"
+   "A": "Approve it informally anyway to close the deal faster",
+   "B": "Be transparent about your limits, explore approved alternatives, and escalate the request properly if justified",
+   "C": "Give a firm no without offering any helpful options",
+   "D": "Promise it verbally and plan to back out later"
   },
   "scores": {
    "A": 0,
    "B": 3,
    "C": 1,
    "D": 0
-  }
+  },
+  "targets": [
+   "Sales Executive",
+   "Business Analyst"
+  ]
  },
  {
   "id": "HIR-S24",
   "group": "hiring",
   "type": "situation",
   "category": "Integrity",
-  "question": "Your manager asks you to report a target as met when it was narrowly missed. What do you do?",
+  "question": "A team lead asks you to round up conversion or financial numbers so a quarterly target looks achieved. What do you do?",
   "options": {
-   "A": "Report it as met",
-   "B": "Explain the risk and report the actual figure with context",
-   "C": "Report it as met but tell a colleague",
-   "D": "Ask HR to decide"
+   "A": "Adjust the numbers as requested to avoid friction",
+   "B": "Explain why accurate figures matter and present the true numbers alongside context and next steps",
+   "C": "Alter the chart labels while leaving the table numbers alone",
+   "D": "Leak the disagreement to other departments"
   },
   "scores": {
    "A": 0,
    "B": 3,
    "C": 0,
-   "D": 1
-  }
+   "D": 0
+  },
+  "targets": [
+   "Finance / Accounts Executive",
+   "Data Analyst"
+  ]
  },
  {
   "id": "HIR-S25",
   "group": "hiring",
   "type": "situation",
   "category": "Collaboration",
-  "question": "Another team's delay is blocking your work. What do you do?",
+  "question": "Another department's pending dependency is holding up your team's delivery. How do you handle it?",
   "options": {
-   "A": "Escalate to senior management first",
-   "B": "Talk to their lead, understand the issue and agree a plan",
-   "C": "Wait until they finish",
-   "D": "Do their part yourself without asking"
+   "A": "Send a blunt escalation to leadership on your first follow-up",
+   "B": "Connect directly with the owner to understand their bottleneck, agree on a minimal viable handoff, and keep stakeholders informed",
+   "C": "Sit idle and blame the other team when asked for status",
+   "D": "Modify someone else's code or sheet without telling them"
   },
   "scores": {
    "A": 1,
    "B": 3,
    "C": 0,
-   "D": 1
-  }
+   "D": 0
+  },
+  "targets": [
+   "Product Manager",
+   "Operations Executive"
+  ]
  },
  {
   "id": "HIR-S26",
   "group": "hiring",
   "type": "situation",
   "category": "Problem solving",
-  "question": "A process you use daily keeps causing errors. What do you do?",
+  "question": "A recurring manual check or script keeps failing every few days with slightly different symptoms. What do you do?",
   "options": {
-   "A": "Keep fixing errors as they appear",
-   "B": "Find the cause and propose a fix to the team",
-   "C": "Complain about the process",
-   "D": "Stop using the process"
+   "A": "Keep manually patching each failure as it happens",
+   "B": "Trace the underlying pattern, add proper validation/logging, and document the permanent fix",
+   "C": "Disable the check so alerts stop coming in",
+   "D": "Rewrite the entire system from scratch without diagnosing the cause"
   },
   "scores": {
    "A": 1,
    "B": 3,
    "C": 0,
-   "D": 0
-  }
+   "D": 1
+  },
+  "targets": [
+   "Software Developer",
+   "Data Analyst"
+  ]
  },
  {
   "id": "HIR-S27",
   "group": "hiring",
   "type": "situation",
   "category": "Communication",
-  "question": "You must share bad news about a delay with a client. What do you do?",
+  "question": "You know a rollout or shipment will be delayed by two days, and the client has not asked yet. What do you do?",
   "options": {
-   "A": "Wait until they ask",
-   "B": "Inform them early with the reason and a new plan",
-   "C": "Send a short email with no details",
-   "D": "Ask your manager to tell them"
+   "A": "Wait until the client follows up on the due date",
+   "B": "Proactively inform the client early with the reason, mitigation plan, and new commitment",
+   "C": "Send a vague one-line delay notice with no new date",
+   "D": "Ask someone else to deliver the news so you avoid pushback"
   },
   "scores": {
    "A": 0,
    "B": 3,
    "C": 1,
-   "D": 1
-  }
+   "D": 0
+  },
+  "targets": [
+   "Customer Support Executive",
+   "Sales Executive"
+  ]
  },
  {
   "id": "HIR-S28",
   "group": "hiring",
   "type": "situation",
   "category": "Learning agility",
-  "question": "Your company introduces new software you find confusing. What do you do?",
+  "question": "Your organization adopts a new workflow or AI/reporting tool that changes how your daily tasks are done. What is your approach?",
   "options": {
-   "A": "Keep using the old method",
-   "B": "Use the training and ask colleagues for tips",
-   "C": "Complain that it's unnecessary",
-   "D": "Wait for others to learn it first"
+   "A": "Stick to old manual habits and resist the new tool",
+   "B": "Test it on sample tasks, learn where it saves time or adds risk, and share practical tips with teammates",
+   "C": "Rely on it blindly without checking accuracy",
+   "D": "Complain that the old way was already fine"
   },
   "scores": {
    "A": 0,
    "B": 3,
-   "C": 0,
-   "D": 1
-  }
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Data Analyst",
+   "Content Writer"
+  ]
  },
  {
   "id": "HIR-S29",
   "group": "hiring",
   "type": "situation",
   "category": "Leadership",
-  "question": "Your team is demotivated after a failed project. What do you do?",
+  "question": "A high-effort project misses its goal and morale in the group is visibly low. How do you help reset the team?",
   "options": {
-   "A": "Move on to the next project quickly",
-   "B": "Hold a short review, recognise effort and agree lessons",
-   "C": "Point out who made mistakes",
-   "D": "Give everyone a day off and say nothing"
+   "A": "Brush past it immediately without talking about what happened",
+   "B": "Run a blameless retrospective to capture concrete lessons, recognize solid effort, and set a clear next win",
+   "C": "Assign blame to specific individuals for the miss",
+   "D": "Let the team stay disengaged until the next assignment starts"
   },
   "scores": {
    "A": 1,
    "B": 3,
    "C": 0,
-   "D": 1
-  }
+   "D": 0
+  },
+  "targets": [
+   "Team Lead / Manager",
+   "HR Executive"
+  ]
  },
  {
   "id": "HIR-S30",
   "group": "hiring",
   "type": "situation",
   "category": "Ethics",
-  "question": "A supplier offers you an expensive gift during a contract negotiation. What do you do?",
+  "question": "A vendor sends a high-value gift hamper to your home or desk during an active selection evaluation. What do you do?",
   "options": {
-   "A": "Accept it; it's only a gift",
-   "B": "Decline politely and follow the gifts policy",
-   "C": "Accept and declare it later",
-   "D": "Accept and give it to the team"
+   "A": "Keep it quietly since nobody asked",
+   "B": "Follow the company's gift/conflict policy—decline or disclose and log it transparently",
+   "C": "Share the items with friends outside work",
+   "D": "Use it to ask the vendor for extra favors"
   },
   "scores": {
    "A": 0,
    "B": 3,
-   "C": 1,
-   "D": 1
-  }
+   "C": 0,
+   "D": 0
+  },
+  "targets": [
+   "Finance / Accounts Executive",
+   "Operations Executive"
+  ]
  },
  {
   "id": "HIR-S31",
   "group": "hiring",
   "type": "situation",
   "category": "Time management",
-  "question": "Your manager adds an urgent task when your day is already full. What do you do?",
+  "question": "Your calendar is packed with back-to-back meetings, leaving no deep-work time for analysis or writing. What do you do?",
   "options": {
-   "A": "Accept and stay late without saying anything",
-   "B": "Ask which task can move so the urgent one fits",
-   "C": "Say you're too busy",
-   "D": "Accept and leave something unfinished"
+   "A": "Stay up late every night to draft your actual work",
+   "B": "Decline or shorten non-essential meetings, batch updates asynchronously, and block focus hours",
+   "C": "Attend meetings while half-focused and miss deadlines",
+   "D": "Skip meetings silently without informing organizers"
   },
   "scores": {
    "A": 1,
    "B": 3,
    "C": 0,
    "D": 0
-  }
+  },
+  "targets": [
+   "Content Writer",
+   "Product Manager"
+  ]
  },
  {
   "id": "HIR-S32",
   "group": "hiring",
   "type": "situation",
   "category": "Resilience",
-  "question": "Your proposal is rejected in a meeting. What do you do?",
+  "question": "Leadership turns down a proposal you spent significant effort preparing. What do you do?",
   "options": {
-   "A": "Stop suggesting ideas",
-   "B": "Ask for the reasons and improve it",
-   "C": "Argue until they agree",
-   "D": "Accept it and move on without asking"
+   "A": "Stop pitching ideas in future meetings",
+   "B": "Ask what criteria or constraints drove the decision, learn from it, and refine future proposals",
+   "C": "Argue repeatedly in the meeting to force reversal",
+   "D": "Take it as personal rejection and lose motivation"
   },
   "scores": {
    "A": 0,
    "B": 3,
    "C": 0,
    "D": 1
-  }
+  },
+  "targets": [
+   "Business Analyst",
+   "Content Writer"
+  ]
  },
  {
   "id": "HIR-S33",
   "group": "hiring",
   "type": "situation",
   "category": "Inclusion",
-  "question": "A colleague is always left out of team lunches. What do you do?",
+  "question": "Remote or quieter members of a cross-functional team rarely get a word in during hybrid meetings. What do you do?",
   "options": {
-   "A": "Nothing; it's personal time",
-   "B": "Invite them next time",
-   "C": "Ask others why they exclude them, then decide",
-   "D": "Tell the manager"
+   "A": "Treat speaking up as purely their responsibility",
+   "B": "Create space for structured input, check for chat/remote comments, and invite quieter perspectives",
+   "C": "Talk over them to keep the meeting moving fast",
+   "D": "Only loop in people who are already vocal"
   },
   "scores": {
    "A": 1,
    "B": 3,
-   "C": 2,
+   "C": 0,
    "D": 1
-  }
+  },
+  "targets": [
+   "HR Executive",
+   "Teacher / Trainer"
+  ]
  },
  {
   "id": "HIR-S34",
   "group": "hiring",
   "type": "situation",
   "category": "Accountability",
-  "question": "You promised a report by Friday but realise it won't be ready. What do you do?",
+  "question": "You committed to delivering a report or feature by Friday afternoon, and by Thursday you see it will slip to Monday. What do you do?",
   "options": {
-   "A": "Submit a rushed version on Friday",
-   "B": "Tell the stakeholder early and agree a new date",
-   "C": "Say nothing and submit Monday",
-   "D": "Blame missing data"
+   "A": "Wait until Friday evening to mention the delay",
+   "B": "Flag it early on Thursday, share what is done vs. pending, and propose a realistic Monday delivery time",
+   "C": "Submit incomplete or unverified work on Friday just to hit the date",
+   "D": "Blame teammate availability without offering a recovery plan"
   },
   "scores": {
-   "A": 1,
+   "A": 0,
    "B": 3,
-   "C": 0,
+   "C": 1,
    "D": 0
-  }
+  },
+  "targets": [
+   "Operations Executive",
+   "Software Developer"
+  ]
  },
  {
   "id": "HIR-S35",
   "group": "hiring",
   "type": "situation",
   "category": "Data privacy",
-  "question": "A colleague asks you to email a customer list to their personal account. What do you do?",
+  "question": "A teammate asks you to export a spreadsheet of customer emails and phone numbers to a personal drive for convenience. What do you do?",
   "options": {
-   "A": "Send it; they're a colleague",
-   "B": "Refuse and explain the data policy",
-   "C": "Send it with a password",
-   "D": "Ask your manager first"
+   "A": "Send it right away since they work at the same company",
+   "B": "Refuse and guide them to use approved, access-controlled company tools in line with privacy policy",
+   "C": "Email it to your own personal account first and forward it",
+   "D": "Ignore their message without replying"
   },
   "scores": {
    "A": 0,
    "B": 3,
    "C": 0,
-   "D": 2
-  }
+   "D": 1
+  },
+  "targets": [
+   "Data Analyst",
+   "Admin / Back Office Executive"
+  ]
  },
  {
   "id": "HIR-S36",
   "group": "hiring",
   "type": "situation",
   "category": "Initiative",
-  "question": "You notice a gap in your team's documentation. What do you do?",
+  "question": "You notice onboarding guides or SOPs are outdated, causing repeated questions from new hires and clients. What do you do?",
   "options": {
-   "A": "Assume someone else will fix it",
-   "B": "Draft the missing part and share it",
-   "C": "Mention it in the next meeting only",
-   "D": "Complain about poor documentation"
+   "A": "Leave it as is because updating docs is not your main job",
+   "B": "Update the key sections or draft clear templates and share them with the team",
+   "C": "Complain that nobody reads documentation anyway",
+   "D": "Delete old docs without replacing them"
   },
   "scores": {
    "A": 0,
    "B": 3,
-   "C": 1,
+   "C": 0,
    "D": 0
-  }
+  },
+  "targets": [
+   "Content Writer",
+   "Teacher / Trainer"
+  ]
  },
  {
   "id": "HIR-S37",
   "group": "hiring",
   "type": "situation",
   "category": "Stress",
-  "question": "A system outage happens during your shift and customers are complaining. What do you do?",
+  "question": "A live service outage or billing glitch happens during busy hours and users are posting complaints. How do you respond?",
   "options": {
-   "A": "Panic and wait for help",
-   "B": "Follow the incident process and keep customers updated",
-   "C": "Turn off notifications",
-   "D": "Try random fixes yourself"
+   "A": "Panic or freeze up waiting for someone else to take charge",
+   "B": "Follow the incident checklist, keep status updates clear and calm, and focus on structured resolution",
+   "C": "Push untested hotfixes in a rush without checking impact",
+   "D": "Mute alerts and step away until the rush passes"
   },
   "scores": {
    "A": 0,
    "B": 3,
-   "C": 0,
-   "D": 1
-  }
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Customer Support Executive",
+   "Software Developer"
+  ]
  },
  {
   "id": "HIR-S38",
   "group": "hiring",
   "type": "situation",
   "category": "Feedback",
-  "question": "A colleague's work has repeated errors that affect yours. What do you do?",
+  "question": "A peer's draft or code repeatedly introduces small errors that slow down your downstream review. How do you give feedback?",
   "options": {
-   "A": "Fix them yourself every time",
-   "B": "Give them specific, private feedback and offer help",
-   "C": "Report them to the manager immediately",
-   "D": "Mention it publicly in a meeting"
+   "A": "Silently fix every mistake yourself without saying anything",
+   "B": "Share specific, actionable examples privately and agree on a quick pre-handoff checklist",
+   "C": "Point out the mistakes publicly in a group channel",
+   "D": "Reject their work without explaining what needs fixing"
   },
   "scores": {
    "A": 1,
    "B": 3,
-   "C": 1,
+   "C": 0,
    "D": 0
-  }
+  },
+  "targets": [
+   "Team Lead / Manager",
+   "Teacher / Trainer"
+  ]
  },
  {
   "id": "HIR-S39",
   "group": "hiring",
   "type": "situation",
   "category": "Customer focus",
-  "question": "A long-time customer is rude to you on a call. What do you do?",
+  "question": "An existing customer becomes rude and impatient on a support or account call over a billing charge. How do you handle it?",
   "options": {
-   "A": "Be rude back",
-   "B": "Stay calm, acknowledge the issue and focus on solving it",
-   "C": "Hang up",
-   "D": "Transfer them to someone else"
+   "A": "Match their tone or argue back about company rules",
+   "B": "Stay composed, de-escalate calmly, verify the charge details, and explain the resolution clearly",
+   "C": "End the call abruptly",
+   "D": "Pass them to another team without checking the account first"
   },
   "scores": {
    "A": 0,
    "B": 3,
    "C": 0,
    "D": 1
-  }
+  },
+  "targets": [
+   "Customer Support Executive",
+   "Finance / Accounts Executive"
+  ]
  },
  {
   "id": "HIR-S40",
   "group": "hiring",
   "type": "situation",
   "category": "Ownership",
-  "question": "You find a mistake in a report already sent to leadership. What do you do?",
+  "question": "After sending a status or financial report to leadership, you spot a mistake in one of the summary lines. What do you do?",
   "options": {
-   "A": "Hope nobody notices",
-   "B": "Send a correction promptly with a short note",
-   "C": "Fix it in the next report",
-   "D": "Ask a colleague to correct it quietly"
+   "A": "Hope nobody notices the mistake in the sent report",
+   "B": "Send a timely correction clearly highlighting what changed and why",
+   "C": "Fix it only in next month's report",
+   "D": "Ask a junior colleague to take the blame for it"
   },
   "scores": {
    "A": 0,
    "B": 3,
    "C": 1,
    "D": 0
-  }
+  },
+  "targets": [
+   "Finance / Accounts Executive",
+   "Admin / Back Office Executive"
+  ]
  },
  {
   "id": "HIR-P21",
@@ -4858,5 +5018,833 @@
   "category": "Emotional stability",
   "question": "I don't take setbacks personally.",
   "reverse": false
+ },
+ {
+  "id": "SCH-S41",
+  "group": "school",
+  "type": "situation",
+  "category": "Analytical Problem Solving",
+  "question": "Your school's annual fest registration desk has long queues and manual entry errors. You are asked to help fix it. What is your first instinct?",
+  "options": {
+   "A": "Build a quick form and spreadsheet formula setup to automate entries and track counts in real time.",
+   "B": "Divide the queue by class and assign two volunteers per line to speed up manual checking.",
+   "C": "Design clearer directional posters so students know where to stand before reaching the desk.",
+   "D": "Tell the teacher in charge that more staff are needed and wait for instructions."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Science (PCM: maths focus)"
+  ]
+ },
+ {
+  "id": "SCH-S42",
+  "group": "school",
+  "type": "situation",
+  "category": "Systems & Logic",
+  "question": "Your school's science club model bridge keeps collapsing under a 2 kg weight test two days before the exhibition. How do you fix it?",
+  "options": {
+   "A": "Inspect the exact joint that bends first, test triangular reinforcement on a small section, and rebuild that weak point.",
+   "B": "Wrap extra glue and tape evenly across the entire bridge so every part is thicker.",
+   "C": "Ask the judges if you can test it with a lighter 1 kg weight instead.",
+   "D": "Build a completely new bridge from scratch using a random design from the internet."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Science (PCM: maths focus)"
+  ]
+ },
+ {
+  "id": "SCH-S43",
+  "group": "school",
+  "type": "situation",
+  "category": "Quantitative Reasoning",
+  "question": "Your school bus is frequently 15 minutes late, and the transport coordinator asks student prefects for practical ideas. What do you propose?",
+  "options": {
+   "A": "Log pickup times at each stop for a week to spot the bottleneck route and adjust stop sequence or departure time.",
+   "B": "Send a daily reminder message to all students to reach their stops 10 minutes earlier.",
+   "C": "Ask the driver to take shortcuts through smaller residential lanes during peak traffic.",
+   "D": "Request the principal to allow late arrivals for all bus students without changing the schedule."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Science (PCM: maths focus)"
+  ]
+ },
+ {
+  "id": "SCH-S44",
+  "group": "school",
+  "type": "situation",
+  "category": "Care & Observation",
+  "question": "During a school sports event, a classmate feels dizzy and dehydrated after a race, and the first-aid teacher is busy elsewhere. What do you do?",
+  "options": {
+   "A": "Move them to shade, check if they are responsive, give small sips of water or ORS, and send someone to call the teacher.",
+   "B": "Immediately run to find the teacher while leaving the student seated on the track.",
+   "C": "Gather friends around them to fan them and ask everyone what happened.",
+   "D": "Assume they are just tired from running and continue watching the next race."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Science (PCB: biology focus)"
+  ]
+ },
+ {
+  "id": "SCH-S45",
+  "group": "school",
+  "type": "situation",
+  "category": "Scientific Inquiry",
+  "question": "Plants in the school eco-garden are turning yellow despite being watered every morning. You are asked to investigate. What is your approach?",
+  "options": {
+   "A": "Compare sunlight exposure, soil drainage, and leaf spots across healthy and yellow plants before changing care.",
+   "B": "Double the amount of water and add general fertilizer to all beds immediately.",
+   "C": "Move all the potted plants indoors away from afternoon sun.",
+   "D": "Trim off the yellow leaves so the garden looks neat for visitors."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Science (PCB: biology focus)"
+  ]
+ },
+ {
+  "id": "SCH-S46",
+  "group": "school",
+  "type": "situation",
+  "category": "Health & Wellbeing Awareness",
+  "question": "Several classmates complain of constant headaches and eye strain during exam preparation week. What helpful step do you suggest?",
+  "options": {
+   "A": "Encourage 20-minute screen breaks, proper study lighting, hydration, and suggest getting an eye checkup if it persists.",
+   "B": "Share the painkiller tablet you carry in your bag so they can finish studying.",
+   "C": "Tell them to study late at night when the house is quiet and screens are less distracting.",
+   "D": "Ignore it since headaches are normal during board exam season."
+  },
+  "scores": {
+   "A": 3,
+   "B": 1,
+   "C": 2,
+   "D": 0
+  },
+  "targets": [
+   "Science (PCB: biology focus)"
+  ]
+ },
+ {
+  "id": "SCH-S47",
+  "group": "school",
+  "type": "situation",
+  "category": "Financial Planning",
+  "question": "Your class gets Rs. 2,000 seed money to run a food stall at the school fair and maximize profit for charity. How do you approach it?",
+  "options": {
+   "A": "Calculate cost per plate, estimate footfall, set a combo price with a clear margin, and record every sale.",
+   "B": "Pick the most popular snack everyone likes and price it slightly higher than the local shop.",
+   "C": "Spend half the budget decorating the stall attractively so more students stop by to look.",
+   "D": "Buy ingredients first and decide the selling price once everything is cooked."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Commerce"
+  ]
+ },
+ {
+  "id": "SCH-S48",
+  "group": "school",
+  "type": "situation",
+  "category": "Negotiation & Budgeting",
+  "question": "You are managing the budget for your class farewell, and the printer's quote for T-shirts exceeds your collected funds by 15%. What do you do?",
+  "options": {
+   "A": "Compare quotes from two other vendors, negotiate a bulk discount, or simplify print colors to fit the budget.",
+   "B": "Ask every student to contribute extra money two days before the event.",
+   "C": "Cancel the T-shirts completely and spend the money on extra snacks instead.",
+   "D": "Order fewer T-shirts than needed and distribute them only to the organizing team."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Commerce"
+  ]
+ },
+ {
+  "id": "SCH-S49",
+  "group": "school",
+  "type": "situation",
+  "category": "Market Sense",
+  "question": "You notice students often forget stationery before tests and have to borrow from friends. If you start a student-run stationery counter, what matters most?",
+  "options": {
+   "A": "Stock high-demand exam items at fair prices, keep change ready, and track daily inventory so nothing runs out.",
+   "B": "Stock expensive fancy pens and notebooks that look unique on social media.",
+   "C": "Open the counter only once a week whenever you have free time between classes.",
+   "D": "Lend items on credit to anyone who asks and collect money at the end of the term."
+  },
+  "scores": {
+   "A": 3,
+   "B": 1,
+   "C": 2,
+   "D": 0
+  },
+  "targets": [
+   "Commerce"
+  ]
+ },
+ {
+  "id": "SCH-S50",
+  "group": "school",
+  "type": "situation",
+  "category": "Policy & Critical Thinking",
+  "question": "Your school is debating whether mobile phones should be allowed on campus for senior students. You are asked to prepare the opening brief. How do you prepare?",
+  "options": {
+   "A": "Survey students and teachers, review policies from other schools, and present balanced arguments on discipline and digital learning.",
+   "B": "Write a persuasive speech arguing strongly for one side based purely on your personal opinion.",
+   "C": "Ask your close friends what they think and summarize their main complaints.",
+   "D": "Copy generic pros-and-cons points from the internet without checking school context."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Humanities / Arts"
+  ]
+ },
+ {
+  "id": "SCH-S51",
+  "group": "school",
+  "type": "situation",
+  "category": "Conflict Resolution & Empathy",
+  "question": "Two sections of Class 10 are arguing over unfair time allocation on the shared basketball court during recess. As student council member, how do you handle it?",
+  "options": {
+   "A": "Meet representatives from both sections, listen to their concerns, and create a transparent alternating weekly schedule.",
+   "B": "Decide on a coin toss every day during recess to see who gets the court.",
+   "C": "Give the court to the section that arrives first after the bell rings.",
+   "D": "Ask the sports teacher to ban both sections from using the court until they stop arguing."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Humanities / Arts"
+  ]
+ },
+ {
+  "id": "SCH-S52",
+  "group": "school",
+  "type": "situation",
+  "category": "Social Awareness & Communication",
+  "question": "A new transfer student from another state struggles with the local language and sits alone during lunch. What do you do?",
+  "options": {
+   "A": "Invite them to join your group, help translate key class instructions, and introduce them to classmates with shared hobbies.",
+   "B": "Smile and say hello whenever you pass them in the corridor.",
+   "C": "Ask the class teacher to assign someone else as their buddy.",
+   "D": "Wait for them to approach others once they feel comfortable."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Humanities / Arts"
+  ]
+ },
+ {
+  "id": "SCH-S53",
+  "group": "school",
+  "type": "situation",
+  "category": "Visual Communication",
+  "question": "You need to explain cyber safety to middle-school students in a 5-minute assembly slot. How do you design the session?",
+  "options": {
+   "A": "Create a visual story using relatable characters, bold slides, and a quick interactive quiz so younger students remember it.",
+   "B": "Prepare a neat bullet-point presentation with accurate facts and read it clearly.",
+   "C": "Distribute a printed handout listing 15 rules they must follow online.",
+   "D": "Read out an article on cyber safety directly from a textbook or website."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Creative & Design"
+  ]
+ },
+ {
+  "id": "SCH-S54",
+  "group": "school",
+  "type": "situation",
+  "category": "Aesthetic & Functional Design",
+  "question": "Your school magazine looks cluttered and students rarely pick up copies. You are appointed design editor. What is your first change?",
+  "options": {
+   "A": "Redesign the layout with clear typography, visual hierarchy, student illustrations, and shorter scannable articles.",
+   "B": "Use bright neon backgrounds and five different decorative fonts on every page to grab attention.",
+   "C": "Print more copies and place them on every classroom desk.",
+   "D": "Keep the exact same layout because changing templates takes too much effort."
+  },
+  "scores": {
+   "A": 3,
+   "B": 1,
+   "C": 2,
+   "D": 0
+  },
+  "targets": [
+   "Creative & Design"
+  ]
+ },
+ {
+  "id": "SCH-S55",
+  "group": "school",
+  "type": "situation",
+  "category": "Creative Problem Solving",
+  "question": "The drama club needs a realistic forest backdrop for the annual play, but the budget for props is almost zero. What do you do?",
+  "options": {
+   "A": "Combine recycled cardboard cutouts, layered paper textures, and clever stage lighting to create depth on a low budget.",
+   "B": "Project a static forest photo from Google onto the back wall.",
+   "C": "Ask actors to describe the forest in their dialogues instead of using any backdrop.",
+   "D": "Tell the director the play cannot happen without buying proper painted curtains."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Creative & Design"
+  ]
+ },
+ {
+  "id": "SCH-P41",
+  "group": "school",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I enjoy taking apart gadgets, apps, or complex ideas just to understand how they work from the inside.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P42",
+  "group": "school",
+  "type": "personality",
+  "category": "Openness",
+  "question": "When given a school assignment, I prefer designing an original presentation or model over following a standard template.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P43",
+  "group": "school",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "Before starting a big exam revision or project, I like breaking it into a daily checklist with deadlines.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P44",
+  "group": "school",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I often leave school assignments until the night before submission and rush to finish them.",
+  "reverse": true
+ },
+ {
+  "id": "SCH-P45",
+  "group": "school",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I feel energized when pitching ideas, leading group discussions, or representing my class on stage.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P46",
+  "group": "school",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "In group activities, I naturally take the initiative to organize people and keep everyone talking.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P47",
+  "group": "school",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "Classmates often come to me when they need someone to listen patiently and help resolve a disagreement.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P48",
+  "group": "school",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "I genuinely enjoy explaining difficult topics to friends who are struggling to keep up in class.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P49",
+  "group": "school",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "When exam dates clash or a plan changes at the last minute, I stay calm and reorganize my schedule.",
+  "reverse": false
+ },
+ {
+  "id": "SCH-P50",
+  "group": "school",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "Even minor criticism from a teacher makes me worry about my performance for the rest of the day.",
+  "reverse": true
+ },
+ {
+  "id": "COL-S41",
+  "group": "college",
+  "type": "situation",
+  "category": "Systems & Root-Cause Logic",
+  "question": "A college fest registration web app crashes 2 hours before ticket sales open, and the team is panicking. You have access to logs and setup. What do you do?",
+  "options": {
+   "A": "Check the error logs to isolate the bottleneck, deploy a lightweight backup form so sales don't stop, then fix the root bug.",
+   "B": "Spend the next 2 hours trying to rewrite the broken module before letting anyone register.",
+   "C": "Post an apology on social media and delay ticket sales until the next day.",
+   "D": "Wait for the senior developer who originally built the site to come online."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Software Developer"
+  ]
+ },
+ {
+  "id": "COL-S42",
+  "group": "college",
+  "type": "situation",
+  "category": "Data Integrity & Analytics",
+  "question": "While analyzing survey data for a research project, you notice 18% of entries have impossible values (e.g., age = 250). Your teammate says to ignore them so the sample stays large. What do you do?",
+  "options": {
+   "A": "Audit the raw form validation, separate corrupted rows, document the cleaning rules, and compare results with and without outliers.",
+   "B": "Replace all impossible numbers with the column average without noting it in the report.",
+   "C": "Leave the data untouched so you don't reduce the total participant count.",
+   "D": "Delete random rows until the charts look smoother."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Data Analyst"
+  ]
+ },
+ {
+  "id": "COL-S43",
+  "group": "college",
+  "type": "situation",
+  "category": "Technical Architecture & Trade-offs",
+  "question": "For a 24-hour hackathon, a teammate wants to train a complex deep-learning model from scratch, which might take 16 hours just to run. How do you steer the team?",
+  "options": {
+   "A": "Use a pre-trained model or lightweight baseline first to get an end-to-end working demo, then iterate on accuracy if time remains.",
+   "B": "Let them train the heavy model overnight while the rest of the team waits with nothing to integrate.",
+   "C": "Hardcode fake outputs for the demo and skip building any real backend.",
+   "D": "Switch the project topic halfway through the hackathon."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Software Developer",
+   "Data Analyst"
+  ]
+ },
+ {
+  "id": "COL-S44",
+  "group": "college",
+  "type": "situation",
+  "category": "Product Discovery & Retention",
+  "question": "You launch a campus peer-tutoring platform. 250 students sign up in week one, but almost nobody books a second session. What is your next step?",
+  "options": {
+   "A": "Interview 10-15 drop-off users and inspect funnel metrics to find whether the issue is tutor quality, pricing, or scheduling friction.",
+   "B": "Run more Instagram ads and offer a 50% discount coupon to bring in new sign-ups.",
+   "C": "Add gamification features like badges and leaderboards hoping engagement increases.",
+   "D": "Conclude that students prefer free videos and shut the platform down."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Product Manager"
+  ]
+ },
+ {
+  "id": "COL-S45",
+  "group": "college",
+  "type": "situation",
+  "category": "Business Strategy & Consulting",
+  "question": "A local cafe near your college has high afternoon footfall but very low profit margins. They ask your business club for advice. How do you structure your recommendation?",
+  "options": {
+   "A": "Analyze item-level margins and peak-hour table turnover, then suggest high-margin combo meals and faster takeaway prep.",
+   "B": "Suggest lowering all menu prices by 20% to attract even more students.",
+   "C": "Recommend spending heavily on influencer reels before checking food costs.",
+   "D": "Tell them to stay open until 3 AM without checking staffing costs or demand."
+  },
+  "scores": {
+   "A": 3,
+   "B": 1,
+   "C": 2,
+   "D": 0
+  },
+  "targets": [
+   "Business Analyst"
+  ]
+ },
+ {
+  "id": "COL-S46",
+  "group": "college",
+  "type": "situation",
+  "category": "Prioritization & Scope Management",
+  "question": "Two weeks before launching your startup prototype, stakeholders request four major new features. Your engineering team only has bandwidth for one. What do you do?",
+  "options": {
+   "A": "Score all four features by user impact vs. build effort, ship the highest-impact one now, and schedule the rest for v2.",
+   "B": "Ask developers to work sleepless nights to squeeze all four features in half-baked.",
+   "C": "Build the easiest cosmetic feature first because it takes the least discussion.",
+   "D": "Delay the launch indefinitely until every requested feature is completed."
+  },
+  "scores": {
+   "A": 3,
+   "B": 1,
+   "C": 2,
+   "D": 0
+  },
+  "targets": [
+   "Product Manager",
+   "Business Analyst"
+  ]
+ },
+ {
+  "id": "COL-S47",
+  "group": "college",
+  "type": "situation",
+  "category": "Team Alignment & Execution",
+  "question": "Two teammates in your final-year capstone group disagree strongly on the tech stack, delaying progress by a week. How do you resolve it?",
+  "options": {
+   "A": "Set a 30-minute decision meeting, evaluate both options against project deadline and team skills, pick one, and assign clear milestones.",
+   "B": "Let them keep debating until one convinces the other so nobody feels overruled.",
+   "C": "Split the project so each person builds their module in an incompatible tool.",
+   "D": "Quietly build the core prototype yourself over the weekend to avoid confrontation."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Team Lead / Manager"
+  ]
+ },
+ {
+  "id": "COL-S48",
+  "group": "college",
+  "type": "situation",
+  "category": "Crisis & Logistics Management",
+  "question": "You are leading logistics for a 500-attendee tech symposium. On event morning, the keynote speaker's flight is delayed by 2 hours. What is your move?",
+  "options": {
+   "A": "Swap the keynote with the afternoon panel discussion, brief moderators immediately, and push live schedule updates to attendees.",
+   "B": "Keep the auditorium empty for 2 hours and ask attendees to wait patiently.",
+   "C": "Cancel the keynote session altogether and end the event early.",
+   "D": "Wait until the scheduled start time to announce the delay on stage."
+  },
+  "scores": {
+   "A": 3,
+   "B": 1,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Operations Executive"
+  ]
+ },
+ {
+  "id": "COL-S49",
+  "group": "college",
+  "type": "situation",
+  "category": "Accountability & Delegation",
+  "question": "A junior volunteer in your society repeatedly misses deadlines because they feel overwhelmed by tasks they don't fully understand. How do you respond?",
+  "options": {
+   "A": "Have a 1-on-1 check-in, break their tasks into smaller milestones, clarify expectations, and pair them with a peer mentor.",
+   "B": "Publicly call them out in the WhatsApp group so others don't repeat the mistake.",
+   "C": "Take away all their work and stop assigning them anything.",
+   "D": "Keep sending urgent reminder messages every hour until they submit."
+  },
+  "scores": {
+   "A": 3,
+   "B": 0,
+   "C": 1,
+   "D": 2
+  },
+  "targets": [
+   "HR Executive",
+   "Team Lead / Manager"
+  ]
+ },
+ {
+  "id": "COL-S50",
+  "group": "college",
+  "type": "situation",
+  "category": "User Empathy & UX Research",
+  "question": "User feedback on your team's mobile app prototype says, 'It has great features, but it feels confusing to navigate.' How do you respond?",
+  "options": {
+   "A": "Observe 5 new users attempting a core task without hints, note where they hesitate, and simplify the navigation flow.",
+   "B": "Add a 6-screen onboarding tutorial explaining what every button does.",
+   "C": "Change the color palette and fonts to make the screens look more modern.",
+   "D": "Assume users will get used to it once they spend 10 minutes exploring."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Graphic / UI Designer",
+   "Product Manager"
+  ]
+ },
+ {
+  "id": "COL-S51",
+  "group": "college",
+  "type": "situation",
+  "category": "Content & Growth Marketing",
+  "question": "Your college festival's social media posts get plenty of likes from committee members, but ticket conversions from other colleges are flat. What do you change?",
+  "options": {
+   "A": "Shift to outcome-driven reels highlighting prizes, speakers, and campus ambassadors at target colleges with trackable referral links.",
+   "B": "Post the same event poster three times a day with more hashtags.",
+   "C": "Ask committee members to comment more so the algorithm boosts the posts.",
+   "D": "Buy generic followers to make the page look larger."
+  },
+  "scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Marketing Executive",
+   "Sales Executive"
+  ]
+ },
+ {
+  "id": "COL-S52",
+  "group": "college",
+  "type": "situation",
+  "category": "Accessibility & Inclusive Design",
+  "question": "While designing an EdTech portal, you notice low-contrast grey text looks sleek on your MacBook screen, but is hard to read on budget phones in sunlight. What do you do?",
+  "options": {
+   "A": "Increase text contrast to meet WCAG readability standards and test layouts across low-end mobile screens.",
+   "B": "Keep the light grey text because it fits the minimalist aesthetic moodboard.",
+   "C": "Add a note telling users to turn up their screen brightness.",
+   "D": "Make the font size smaller so more content fits above the fold."
+  },
+  "scores": {
+   "A": 3,
+   "B": 1,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Graphic / UI Designer",
+   "Content Writer"
+  ]
+ },
+ {
+  "id": "COL-S53",
+  "group": "college",
+  "type": "situation",
+  "category": "Ethics & Stakeholder Transparency",
+  "question": "During a summer internship, you realize a spreadsheet filter mistake made client revenue projections look 20% higher than reality. The review meeting starts in 1 hour. What do you do?",
+  "options": {
+   "A": "Immediately inform your manager, fix the formula, and prepare a brief note explaining the corrected numbers transparently.",
+   "B": "Present the inflated numbers so the client stays happy, and quietly fix the sheet afterward.",
+   "C": "Delete that slide right before the meeting without telling anyone why.",
+   "D": "Hope nobody checks the underlying spreadsheet during Q&A."
+  },
+  "scores": {
+   "A": 3,
+   "B": 0,
+   "C": 1,
+   "D": 0
+  },
+  "targets": [
+   "Finance / Accounts Executive",
+   "Business Analyst"
+  ]
+ },
+ {
+  "id": "COL-S54",
+  "group": "college",
+  "type": "situation",
+  "category": "Risk & Financial Evaluation",
+  "question": "Your college entrepreneurship cell has Rs. 50,000 to award as micro-grants to two student startups. How do you evaluate competing pitches?",
+  "options": {
+   "A": "Assess unit economics, validated customer demand, realistic burn rate, and clear milestones for how the grant will be used.",
+   "B": "Award the money to whichever team has the slickest slide deck and most confident speaker.",
+   "C": "Split the Rs. 50,000 equally among all 10 applicants so nobody feels left out.",
+   "D": "Pick the idea that sounds most futuristic even if they have zero customer validation."
+  },
+  "scores": {
+   "A": 3,
+   "B": 1,
+   "C": 2,
+   "D": 0
+  },
+  "targets": [
+   "Finance / Accounts Executive"
+  ]
+ },
+ {
+  "id": "COL-S55",
+  "group": "college",
+  "type": "situation",
+  "category": "Academic Rigor & Literature Synthesis",
+  "question": "While writing a review paper, you find two recent studies that directly contradict your initial hypothesis. How do you handle them?",
+  "options": {
+   "A": "Include both studies, compare their methodologies and datasets, and refine your discussion to explain the discrepancy.",
+   "B": "Omit those two papers from your bibliography so your argument looks cleaner.",
+   "C": "Mention them in one vague footnote without analyzing why their results differed.",
+   "D": "Abandon your paper topic because the literature isn't unanimous."
+  },
+  "scores": {
+   "A": 3,
+   "B": 0,
+   "C": 2,
+   "D": 1
+  },
+  "targets": [
+   "Data Analyst",
+   "Teacher / Trainer"
+  ]
+ },
+ {
+  "id": "COL-P41",
+  "group": "college",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I prefer roles where I experiment with unfamiliar tools and ambiguous problems rather than following a fixed playbook.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P42",
+  "group": "college",
+  "type": "personality",
+  "category": "Openness",
+  "question": "I enjoy connecting ideas across completely different fields—such as psychology, design, business, and technology.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P43",
+  "group": "college",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I double-check edge cases, numbers, and documentation even when nobody else is reviewing my work.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P44",
+  "group": "college",
+  "type": "personality",
+  "category": "Conscientiousness",
+  "question": "I often start multiple side projects or courses with excitement but struggle to finish the final 20%.",
+  "reverse": true
+ },
+ {
+  "id": "COL-P45",
+  "group": "college",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "Networking with new people, pitching proposals, and leading team meetings come naturally to me.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P46",
+  "group": "college",
+  "type": "personality",
+  "category": "Extraversion",
+  "question": "I do my deepest, best work when left alone for long stretches without frequent calls or group brainstorming.",
+  "reverse": true
+ },
+ {
+  "id": "COL-P47",
+  "group": "college",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "In team discussions, I naturally pay attention to whether quieter members are being heard and supported.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P48",
+  "group": "college",
+  "type": "personality",
+  "category": "Agreeableness",
+  "question": "When a teammate makes a mistake under pressure, my first instinct is to help fix the issue rather than assign blame.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P49",
+  "group": "college",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "Critical feedback on my project or presentation motivates me to improve rather than making me defensive.",
+  "reverse": false
+ },
+ {
+  "id": "COL-P50",
+  "group": "college",
+  "type": "personality",
+  "category": "Emotional stability",
+  "question": "Tight deadlines or unexpected technical failures during a demo make it hard for me to think clearly.",
+  "reverse": true
  }
 ]
