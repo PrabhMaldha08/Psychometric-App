@@ -72,9 +72,9 @@ Once real results come in, delete the simulated data on the Admin page and retra
 ## Where to change things
 
 - `config.py`: rounds, question counts, weights, band cut-offs, overall-index weights, grades, recommendation thresholds, admin password
-- `engine/roles.py`: the 15 roles, school streams and interview questions (add a role by copying an entry)
+- `engine/roles.py`: the roles, school streams and interview questions (add a role by copying an entry)
 - `engine/text_library.py`: every sentence used in reports
-- `data/question_bank.json`: the 234 questions
+- `data/question_bank.json`: the  questions
 
 ## Files
 
