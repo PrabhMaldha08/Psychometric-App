@@ -1,4 +1,3 @@
-
 from collections import Counter, defaultdict
 import math
 import statistics
@@ -31,12 +30,33 @@ def score_reasoning(questions, answers):
 
 
 def score_situation(questions, answers):
-    points = sum(q["scores"].get(answers.get(q["id"], {}).get("choice"), 0) for q in questions)
+    points = 0
+    by_competency = {}
+    target_pts = defaultdict(float)
+    target_max = defaultdict(float)
+
+    for q in questions:
+        choice = answers.get(q["id"], {}).get("choice")
+        pts = q["scores"].get(choice, 0)
+        points += pts
+        by_competency[q["category"]] = pts
+        for target in q.get("targets", []):
+            target_pts[target] += pts
+            target_max[target] += 3.0
+
     max_points = 3 * len(questions)
-    by_competency = {q["category"]: q["scores"].get(answers.get(q["id"], {}).get("choice"), 0) for q in questions}
-    return {"points": points, "max": max_points,
-            "pct": round(100 * points / max_points, 1) if max_points else 0.0,
-            "competencies": by_competency}
+    affinity = {
+        target: round(target_pts[target] / target_max[target], 3)
+        for target in target_max
+        if target_max[target] > 0
+    }
+    return {
+        "points": points,
+        "max": max_points,
+        "pct": round(100 * points / max_points, 1) if max_points else 0.0,
+        "competencies": by_competency,
+        "affinity": affinity,
+    }
 
 
 def trait_level(mean):
