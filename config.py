@@ -26,7 +26,7 @@ RECENT_PAPERS = 3
 
 # Round 2: situation questions mixed with personality statements.
 ROUND2_SITUATIONS = 5
-ROUND2_PERSONALITY_PER_TRAIT = 1   # 1 = your spec (5 statements). 3-4 gives a more reliable profile.
+ROUND2_PERSONALITY_PER_TRAIT = 2  
 
 REFLECTION_ENABLED = True
 REFLECTION_PROMPT = "In 2-4 sentences, describe a recent challenge you faced and what you did about it."
