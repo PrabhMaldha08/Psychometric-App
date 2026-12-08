@@ -2,7 +2,7 @@ from datetime import date
 import html
 
 import config
-from engine import ml, nlp
+from engine import ml, nlp, roles as roles_mod
 from engine import text_library as T
 from engine.norms import Norms
 
@@ -22,8 +22,10 @@ def fit_level(pct):
     return next(label for cut, label in config.FIT_LEVELS if pct >= cut)
 
 
-def fit_profile(spec, ratings, personality):
-    """Score a role or stream. Fully met = 1, one step short = 0.5, otherwise 0."""
+def fit_profile(spec, ratings, personality, affinity_score=None):
+    """Score a role or stream. Fully met = 1, one step short = 0.5, otherwise 0.
+    If affinity_score (0.0 to 1.0) is available from tagged situation scenarios, blend it in.
+    """
     checks = []
 
     def add(label, key, have_rank, need_rank, have_label, probe_key):
@@ -42,15 +44,33 @@ def fit_profile(spec, ratings, personality):
     if spec.get("situation"):
         need, have = spec["situation"], ratings["Situation"]["band"]
         add(f"Situation judgement: {need} or above", "Situation", BAND_ORDER[have], BAND_ORDER[need], have, "Situation")
-    pct = round(100 * sum(c["score"] for c in checks) / len(checks))
+
+    base_ratio = sum(c["score"] for c in checks) / len(checks)
+    if affinity_score is not None:
+        w = getattr(roles_mod, "SITUATION_AFFINITY_WEIGHT", 0.25)
+        blended = (1.0 - w) * base_ratio + w * affinity_score
+        aff_label = "High" if affinity_score >= 0.75 else ("Average" if affinity_score >= 0.45 else "Low")
+        checks.append({
+            "requirement": "Scenario alignment (situations)",
+            "candidate": f"{aff_label} ({round(affinity_score * 100)}%)",
+            "status": "Met" if affinity_score >= 0.75 else ("Nearly met" if affinity_score >= 0.45 else "Not met"),
+            "score": round(affinity_score, 2),
+            "probe": None,
+        })
+        pct = round(100 * blended)
+    else:
+        pct = round(100 * base_ratio)
+
     return {"pct": pct, "level": fit_level(pct), "checks": checks,
             "met": sum(c["score"] == 1 for c in checks), "total": len(checks)}
 
 
-def rank_profiles(profiles, ratings, personality, top=3):
+def rank_profiles(profiles, ratings, personality, affinity_map=None, top=3):
+    affinity_map = affinity_map or {}
     ranked = []
     for name, spec in profiles.items():
-        f = fit_profile(spec, ratings, personality)
+        aff = affinity_map.get(name)
+        f = fit_profile(spec, ratings, personality, affinity_score=aff)
         ranked.append({"name": name, "about": spec.get("about", ""), **f})
     ranked.sort(key=lambda x: (-x["pct"], -x["total"]))
     return ranked[:top]
@@ -95,6 +115,7 @@ def build_report(name, group, role, scores, reflection=""):
     ratings["Situation"] = norms.rate("situation_pct", sit["pct"])
     ratings["Situation"].update(points=sit["points"], max=sit["max"])
     personality = scores["personality"]
+    affinity_map = sit.get("affinity", {})
 
     reasoning_text = {k: T.REASONING[k][T.band_group(ratings[k]["band"])].format(name=name) for k in ["Overall"] + SECTIONS}
     situation_text = T.SITUATION[T.band_group(ratings["Situation"]["band"])]
@@ -119,13 +140,14 @@ def build_report(name, group, role, scores, reflection=""):
     applied_fit, matches, streams, rec, probes = None, None, None, None, []
     if group == "hiring" and role in config.ROLE_PROFILES:
         applied_fit = {"role": role, "about": config.ROLE_PROFILES[role].get("about", ""),
-                       **fit_profile(config.ROLE_PROFILES[role], ratings, personality)}
+                       **fit_profile(config.ROLE_PROFILES[role], ratings, personality,
+                                      affinity_score=affinity_map.get(role))}
         probes = [c["probe"] for c in applied_fit["checks"] if c["probe"]]
         probes = list(dict.fromkeys(probes))[:4]
     if group in ("hiring", "college"):
-        matches = rank_profiles(config.ROLE_PROFILES, ratings, personality, top=3)
+        matches = rank_profiles(config.ROLE_PROFILES, ratings, personality, affinity_map=affinity_map, top=3)
     if group == "school":
-        streams = rank_profiles(config.STREAMS, ratings, personality, top=2)
+        streams = rank_profiles(config.STREAMS, ratings, personality, affinity_map=affinity_map, top=2)
 
     fit_for_index = applied_fit["pct"] if applied_fit else (matches[0]["pct"] if matches else None)
     overall = overall_index(group, r["pct"], sit["pct"], fit_for_index)
@@ -175,7 +197,6 @@ def build_report(name, group, role, scores, reflection=""):
         "provisional": T.PROVISIONAL.format(n=config.MIN_NORM_SAMPLE) if not norms.ready else None,
         "personality_items_per_trait": config.ROUND2_PERSONALITY_PER_TRAIT,
     }
-
 
 
 def _rating_cell(rt):
