@@ -1,4 +1,6 @@
 
+SITUATION_AFFINITY_WEIGHT = 0.25
+
 ROLES = {
     "Sales Executive": {
         "about": "Finding and winning customers, meeting targets.",
@@ -107,7 +109,6 @@ STREAMS = {  # school students: subject streams to explore after class 10
     },
 }
 
-# Interview questions to probe each requirement a candidate did not fully meet.
 PROBES = {
     "Openness": "Tell me about a time you had to learn something completely new quickly. How did you approach it?",
     "Conscientiousness": "Walk me through how you plan and track your work in a busy week.",
